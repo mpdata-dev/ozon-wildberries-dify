@@ -1,0 +1,14 @@
+.git/
+.github/
+.gitignore
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+.DS_Store
+*.difypkg
+tests/
+pyproject.toml
+requirements-dev.txt
+THIRD_PARTY.md

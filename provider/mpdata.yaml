@@ -1,0 +1,37 @@
+identity:
+  author: mpdata
+  name: mpdata
+  label:
+    en_US: Ozon and Wildberries data API | MPData
+    zh_Hans: Ozon 和 Wildberries 数据 API | MPData
+  description:
+    en_US: Prices, stock, product details, and reviews from Ozon and Wildberries as JSON. Pay for requests with credits. 1,000 free credits.
+    zh_Hans: 采集 Ozon 和 Wildberries 商品的价格、库存、详情和评价，返回 JSON。请求按积分计费。免费送 1,000 积分。
+  icon: icon.svg
+  tags:
+    - search
+    - business
+credentials_for_provider:
+  api_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: MPData API key
+      zh_Hans: MPData API Key
+    placeholder:
+      en_US: your-key
+      zh_Hans: YOUR_API_KEY
+    help:
+      en_US: "Get an API key: 1,000 free credits, no card required"
+      zh_Hans: 获取 API Key：免费送 1,000 积分，无需绑卡
+    url: https://app.mpdata.dev/keys?new=1&utm_source=dify&utm_medium=plugin&utm_content=ozon-wildberries-dify
+tools:
+  - tools/search_products.yaml
+  - tools/get_prices.yaml
+  - tools/get_products.yaml
+  - tools/get_reviews.yaml
+  - tools/get_questions.yaml
+  - tools/get_sellers.yaml
+extra:
+  python:
+    source: provider/mpdata_provider.py

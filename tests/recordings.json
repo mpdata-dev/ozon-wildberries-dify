@@ -1,0 +1,3460 @@
+{
+ "search": {
+  "params": {
+   "marketplace": "ozon",
+   "query": "наушники",
+   "limit": "7"
+  },
+  "body": {
+   "returned_count": 7,
+   "products": [
+    {
+     "id": "2894771799",
+     "title": "Беспроводные наушники COMMO One 2.0, розовый, Яндекс Фабрика",
+     "url": "https://www.ozon.ru/product/2894771799/",
+     "availability": "in_stock",
+     "special_price": 3198,
+     "old_price": 7269,
+     "price_is_from": false,
+     "stock": 72,
+     "stock_precision": "approximate",
+     "delivery": [
+      {
+       "text": "24 декабря",
+       "date": "2026-12-24"
+      }
+     ],
+     "adult": false,
+     "rating": 4.9,
+     "review_count": 2530,
+     "review_count_precision": "exact",
+     "matches_query": true,
+     "position": 1,
+     "image_urls": [
+      "https://ir.ozone.ru/s3/multimedia-1-g/21941491768.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-t/8046828065.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-y/8046828142.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-l/8046828057.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-k/22144515248.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-j/8046827731.jpg"
+     ],
+     "labels": [
+      "Вау-цены",
+      "Бренд проверен"
+     ],
+     "unknown": {
+      "price": "not_loaded",
+      "special_price_for": "not_loaded",
+      "brand": "not_loaded",
+      "video_urls": "not_loaded"
+     }
+    },
+    {
+     "id": "5744284661",
+     "title": "Tecno buds 4 Air White ECO Беспроводные наушники, белые",
+     "url": "https://www.ozon.ru/product/5744284661/",
+     "availability": "in_stock",
+     "special_price": 1079,
+     "old_price": 1090,
+     "price_is_from": false,
+     "stock": 1250,
+     "stock_precision": "at_least",
+     "delivery": [
+      {
+       "text": "Завтра",
+       "date": "2026-12-18"
+      },
+      {
+       "text": "За 30 минут",
+       "date": "2026-12-17",
+       "hours": 0.5
+      }
+     ],
+     "adult": false,
+     "rating": 4.9,
+     "review_count": 1327,
+     "review_count_precision": "exact",
+     "brand": {
+      "name": "Tecno"
+     },
+     "matches_query": true,
+     "position": 2,
+     "image_urls": [
+      "https://ir.ozone.ru/s3/multimedia-1-y/21315918634.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-v/14853397963.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-0/14853397968.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-9/14853397977.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-h/14853397985.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-g/14853397984.jpg"
+     ],
+     "labels": [],
+     "unknown": {
+      "price": "not_loaded",
+      "special_price_for": "not_loaded",
+      "video_urls": "not_loaded"
+     }
+    },
+    {
+     "id": "3506121042",
+     "title": "realme TechLife Buds Беспроводные вкладыши наушники, черные",
+     "url": "https://www.ozon.ru/product/3506121042/",
+     "availability": "in_stock",
+     "special_price": 1286,
+     "old_price": 1699,
+     "price_is_from": false,
+     "stock": 1688,
+     "stock_precision": "approximate",
+     "delivery": [
+      {
+       "text": "Завтра",
+       "date": "2026-12-18"
+      },
+      {
+       "text": "За 30 минут",
+       "date": "2026-12-17",
+       "hours": 0.5
+      }
+     ],
+     "adult": false,
+     "rating": 4.8,
+     "review_count": 7357,
+     "review_count_precision": "exact",
+     "brand": {
+      "name": "realme"
+     },
+     "matches_query": true,
+     "position": 3,
+     "image_urls": [
+      "https://ir.ozone.ru/s3/multimedia-1-1/13272669397.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-b/10414180631.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-c/10414181064.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-s/10414181116.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-3/10414181163.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-f/9060476271.jpg"
+     ],
+     "labels": [
+      "Распродажа"
+     ],
+     "unknown": {
+      "price": "not_loaded",
+      "special_price_for": "not_loaded",
+      "video_urls": "not_loaded"
+     }
+    },
+    {
+     "id": "1682717140",
+     "title": "Xiaomi Redmi Buds 6 Play Наушники беспроводные, черные",
+     "url": "https://www.ozon.ru/product/1682717140/",
+     "availability": "in_stock",
+     "special_price": 989,
+     "old_price": 999,
+     "price_is_from": false,
+     "stock": 35,
+     "stock_precision": "approximate",
+     "delivery": [
+      {
+       "text": "За час",
+       "date": "2026-12-17",
+       "hours": 1
+      }
+     ],
+     "adult": false,
+     "rating": 4.8,
+     "review_count": 39783,
+     "review_count_precision": "exact",
+     "brand": {
+      "name": "Xiaomi"
+     },
+     "matches_query": true,
+     "position": 4,
+     "image_urls": [
+      "https://ir.ozone.ru/s3/multimedia-1-z/7722784115.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-a/7722784126.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-m/7722784138.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-u/7722784146.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-d/7722784165.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-h/7722784169.jpg"
+     ],
+     "labels": [
+      "Распродажа"
+     ],
+     "unknown": {
+      "price": "not_loaded",
+      "special_price_for": "not_loaded",
+      "video_urls": "not_loaded"
+     }
+    },
+    {
+     "id": "5744284578",
+     "title": "Tecno buds 4 Air Blue ECO Беспроводные наушники, голубые",
+     "url": "https://www.ozon.ru/product/5744284578/",
+     "availability": "in_stock",
+     "special_price": 980,
+     "old_price": 1049,
+     "price_is_from": false,
+     "stock": 1347,
+     "stock_precision": "approximate",
+     "delivery": [
+      {
+       "text": "Завтра",
+       "date": "2026-12-18"
+      },
+      {
+       "text": "За 30 минут",
+       "date": "2026-12-17",
+       "hours": 0.5
+      }
+     ],
+     "adult": false,
+     "rating": 4.9,
+     "review_count": 1327,
+     "review_count_precision": "exact",
+     "brand": {
+      "name": "Tecno"
+     },
+     "matches_query": true,
+     "position": 5,
+     "image_urls": [
+      "https://ir.ozone.ru/s3/multimedia-1-l/21315920241.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-w/14853391556.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-6/14853391566.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-h/14853391577.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-n/14853391583.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-f/14853391575.jpg"
+     ],
+     "labels": [
+      "Распродажа"
+     ],
+     "unknown": {
+      "price": "not_loaded",
+      "special_price_for": "not_loaded",
+      "video_urls": "not_loaded"
+     }
+    },
+    {
+     "id": "3506121051",
+     "title": "realme TechLife Buds Беспроводные вкладыши наушники, белые",
+     "url": "https://www.ozon.ru/product/3506121051/",
+     "availability": "in_stock",
+     "special_price": 1286,
+     "old_price": 1699,
+     "price_is_from": false,
+     "stock": 850,
+     "stock_precision": "approximate",
+     "delivery": [
+      {
+       "text": "Завтра",
+       "date": "2026-12-18"
+      },
+      {
+       "text": "За 30 минут",
+       "date": "2026-12-17",
+       "hours": 0.5
+      }
+     ],
+     "adult": false,
+     "rating": 4.8,
+     "review_count": 7357,
+     "review_count_precision": "exact",
+     "brand": {
+      "name": "realme"
+     },
+     "matches_query": true,
+     "position": 6,
+     "image_urls": [
+      "https://ir.ozone.ru/s3/multimedia-1-k/13272669920.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-b/13291075667.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-1/13291075693.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-y/13291075726.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-7/13291075771.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-x/13291075797.jpg"
+     ],
+     "labels": [
+      "Распродажа"
+     ],
+     "unknown": {
+      "price": "not_loaded",
+      "special_price_for": "not_loaded",
+      "video_urls": "not_loaded"
+     }
+    },
+    {
+     "id": "1682717044",
+     "title": "Xiaomi Redmi Buds 6 Play Наушники беспроводные, белые",
+     "url": "https://www.ozon.ru/product/1682717044/",
+     "availability": "in_stock",
+     "special_price": 989,
+     "old_price": 999,
+     "price_is_from": false,
+     "stock": 7,
+     "stock_precision": "approximate",
+     "delivery": [
+      {
+       "text": "За час",
+       "date": "2026-12-17",
+       "hours": 1
+      }
+     ],
+     "adult": false,
+     "rating": 4.8,
+     "review_count": 39783,
+     "review_count_precision": "exact",
+     "brand": {
+      "name": "Xiaomi"
+     },
+     "matches_query": true,
+     "position": 7,
+     "image_urls": [
+      "https://ir.ozone.ru/s3/multimedia-1-m/7722784174.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-s/7722784180.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-1/7722784189.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-8/7722784196.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-e/7722784202.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-o/7722784212.jpg"
+     ],
+     "labels": [
+      "Распродажа"
+     ],
+     "unknown": {
+      "price": "not_loaded",
+      "special_price_for": "not_loaded",
+      "video_urls": "not_loaded"
+     }
+    }
+   ],
+   "products_complete": false,
+   "incomplete_reason": "not_loaded",
+   "corrected_query": null,
+   "next_cursor": "ozon.AAAAAAAAAAAAAAAAtMzjjzXIZ3RdJLxDKASiczQqiNmKLprnivsa37mzwniT4Dka17-z_Oe_8Nsojf8CxiJLZSDCethjxpslcygqFNdrn0dg7AhTlD09bCPdN3HYE-RdZRx2fMs38sAQVwqp1cfFCMKpkKdJUW0d1UtUMOkYv3k6kQ5vrY4b0PaEEaBAzXGfa2pA7mlWZMO7EsP8NBUHSopskl2a_uGaDRpidHrEqdylch2m8_GMH9dMKyPq-1NazMPrX9mWoKYN2yimCmNLzPqR2KaSb7iX3H5G1ayuLHadumJ0sYy8OnJnY-oRXsdtbFnNjw2rXoIPk6xqStuNgT6mP6jLnP9HzoL8IKyfY4tf-N33IzkloIWj-4gwb2-PVLBeKBhGqBi3vruMiuwwQMc3_UFQyVO7MWlFTR1ehEx60JF-svyJH9352Aj4xO-vQqJqVp4r057ED5QrpPDH91O6J8ZvYSlG5XqWDZR2",
+   "unknown": {
+    "total": "not_shown"
+   },
+   "meta": {
+    "marketplace": "ozon",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-17T19:00:00Z",
+    "credits_charged": 1,
+    "credits_remaining": 999
+   }
+  }
+ },
+ "wb_search": {
+  "params": {
+   "marketplace": "wb",
+   "query": "кружка",
+   "sort": "popular",
+   "limit": "8"
+  },
+  "body": {
+   "returned_count": 8,
+   "products": [
+    {
+     "id": "261715291",
+     "title": "Кружка pinterest",
+     "url": "https://www.wildberries.ru/catalog/261715291/detail.aspx",
+     "label": "красный",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "красный"
+      }
+     ],
+     "availability": "in_stock",
+     "price": 634,
+     "special_price": 614,
+     "special_price_for": "wb_wallet",
+     "old_price": 1999,
+     "price_is_from": false,
+     "stock": 40,
+     "stock_precision": "at_least",
+     "delivery": [
+      {
+       "hours": 46,
+       "fee": 0
+      }
+     ],
+     "ships_from": "RU",
+     "adult": false,
+     "rating": 4.9,
+     "review_count": 1078,
+     "review_count_precision": "exact",
+     "brand": {
+      "id": "312164862",
+      "name": "Rabbits Pause"
+     },
+     "seller": {
+      "id": "592198",
+      "name": "Rabbits Pause",
+      "rating": 4.9
+     },
+     "sponsored": true,
+     "matches_query": true,
+     "position": 1,
+     "image_urls": [
+      "https://basket-16.wbbasket.ru/vol2617/part261715/261715291/images/big/1.webp",
+      "https://basket-16.wbbasket.ru/vol2617/part261715/261715291/images/big/2.webp",
+      "https://basket-16.wbbasket.ru/vol2617/part261715/261715291/images/big/3.webp",
+      "https://basket-16.wbbasket.ru/vol2617/part261715/261715291/images/big/4.webp",
+      "https://basket-16.wbbasket.ru/vol2617/part261715/261715291/images/big/5.webp",
+      "https://basket-16.wbbasket.ru/vol2617/part261715/261715291/images/big/6.webp",
+      "https://basket-16.wbbasket.ru/vol2617/part261715/261715291/images/big/7.webp",
+      "https://basket-16.wbbasket.ru/vol2617/part261715/261715291/images/big/8.webp",
+      "https://basket-16.wbbasket.ru/vol2617/part261715/261715291/images/big/9.webp",
+      "https://basket-16.wbbasket.ru/vol2617/part261715/261715291/images/big/10.webp",
+      "https://basket-16.wbbasket.ru/vol2617/part261715/261715291/images/big/11.webp",
+      "https://basket-16.wbbasket.ru/vol2617/part261715/261715291/images/big/12.webp",
+      "https://basket-16.wbbasket.ru/vol2617/part261715/261715291/images/big/13.webp"
+     ],
+     "video_urls": [],
+     "labels": [
+      "Распродажа",
+      "Хорошая цена",
+      "Выбор покупателей"
+     ],
+     "fulfillment": [
+      "seller"
+     ],
+     "match_id": "254441853"
+    },
+    {
+     "id": "2291381636",
+     "title": "Кружки для чая и кофе - подарок на новый год 2027",
+     "url": "https://www.wildberries.ru/catalog/2291381636/detail.aspx",
+     "label": "красный, зеленый, белый",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "красный, зеленый, белый"
+      }
+     ],
+     "availability": "in_stock",
+     "price": 2001,
+     "special_price": 1940,
+     "special_price_for": "wb_wallet",
+     "old_price": 7526,
+     "price_is_from": false,
+     "stock": 40,
+     "stock_precision": "at_least",
+     "delivery": [
+      {
+       "hours": 33,
+       "fee": 0
+      }
+     ],
+     "ships_from": "RU",
+     "adult": false,
+     "rating": 4,
+     "review_count": 1,
+     "review_count_precision": "exact",
+     "brand": {
+      "id": "9658",
+      "name": "Montserrat"
+     },
+     "seller": {
+      "id": "92351",
+      "name": "МАРКЕТСПЕЙС низких цен",
+      "rating": 4.9
+     },
+     "sponsored": true,
+     "matches_query": true,
+     "position": 2,
+     "image_urls": [
+      "https://basket-58.wbbasket.ru/vol22913/part2291381/2291381636/images/big/1.webp",
+      "https://basket-58.wbbasket.ru/vol22913/part2291381/2291381636/images/big/2.webp",
+      "https://basket-58.wbbasket.ru/vol22913/part2291381/2291381636/images/big/3.webp",
+      "https://basket-58.wbbasket.ru/vol22913/part2291381/2291381636/images/big/4.webp",
+      "https://basket-58.wbbasket.ru/vol22913/part2291381/2291381636/images/big/5.webp",
+      "https://basket-58.wbbasket.ru/vol22913/part2291381/2291381636/images/big/6.webp",
+      "https://basket-58.wbbasket.ru/vol22913/part2291381/2291381636/images/big/7.webp",
+      "https://basket-58.wbbasket.ru/vol22913/part2291381/2291381636/images/big/8.webp",
+      "https://basket-58.wbbasket.ru/vol22913/part2291381/2291381636/images/big/9.webp",
+      "https://basket-58.wbbasket.ru/vol22913/part2291381/2291381636/images/big/10.webp",
+      "https://basket-58.wbbasket.ru/vol22913/part2291381/2291381636/images/big/11.webp"
+     ],
+     "video_urls": [],
+     "labels": [
+      "Распродажа",
+      "Оригинал",
+      "Новинка"
+     ],
+     "fulfillment": [
+      "marketplace"
+     ],
+     "match_id": "1464728501"
+    },
+    {
+     "id": "637519274",
+     "title": "Кружка новогодняя пинтерест с ложкой",
+     "url": "https://www.wildberries.ru/catalog/637519274/detail.aspx",
+     "label": "розовый",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "розовый"
+      }
+     ],
+     "availability": "in_stock",
+     "price": 975,
+     "special_price": 945,
+     "special_price_for": "wb_wallet",
+     "old_price": 3250,
+     "price_is_from": false,
+     "stock": 40,
+     "stock_precision": "at_least",
+     "delivery": [
+      {
+       "hours": 33,
+       "fee": 0
+      }
+     ],
+     "ships_from": "RU",
+     "adult": false,
+     "rating": 4.9,
+     "review_count": 1859,
+     "review_count_precision": "exact",
+     "brand": {
+      "id": "312249953",
+      "name": "PRETHOME"
+     },
+     "seller": {
+      "id": "250054892",
+      "name": "PRETHOME",
+      "rating": 4.9
+     },
+     "sponsored": true,
+     "matches_query": true,
+     "position": 3,
+     "image_urls": [
+      "https://basket-31.wbbasket.ru/vol6375/part637519/637519274/images/big/1.webp",
+      "https://basket-31.wbbasket.ru/vol6375/part637519/637519274/images/big/2.webp",
+      "https://basket-31.wbbasket.ru/vol6375/part637519/637519274/images/big/3.webp",
+      "https://basket-31.wbbasket.ru/vol6375/part637519/637519274/images/big/4.webp",
+      "https://basket-31.wbbasket.ru/vol6375/part637519/637519274/images/big/5.webp",
+      "https://basket-31.wbbasket.ru/vol6375/part637519/637519274/images/big/6.webp"
+     ],
+     "video_urls": [],
+     "labels": [
+      "Распродажа",
+      "Выбор покупателей"
+     ],
+     "fulfillment": [
+      "marketplace"
+     ],
+     "match_id": "1015555316"
+    },
+    {
+     "id": "446825997",
+     "title": "Кружки штабелируемые, 2 шт, 350 мл, YF-SH-YD-16B",
+     "url": "https://www.wildberries.ru/catalog/446825997/detail.aspx",
+     "label": "синий, коричневый",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "синий, коричневый"
+      }
+     ],
+     "availability": "in_stock",
+     "price": 651,
+     "special_price": 631,
+     "special_price_for": "wb_wallet",
+     "old_price": 716,
+     "price_is_from": false,
+     "stock": 40,
+     "stock_precision": "at_least",
+     "delivery": [
+      {
+       "hours": 81,
+       "fee": 0
+      }
+     ],
+     "ships_from": "RU",
+     "adult": false,
+     "rating": 5,
+     "review_count": 135,
+     "review_count_precision": "exact",
+     "brand": {
+      "id": "2585157",
+      "name": "Pragma"
+     },
+     "seller": {
+      "id": "3968796",
+      "name": "Яндекс Фабрика",
+      "rating": 4.9
+     },
+     "sponsored": true,
+     "matches_query": true,
+     "position": 4,
+     "image_urls": [
+      "https://basket-25.wbbasket.ru/vol4468/part446825/446825997/images/big/1.webp",
+      "https://basket-25.wbbasket.ru/vol4468/part446825/446825997/images/big/2.webp",
+      "https://basket-25.wbbasket.ru/vol4468/part446825/446825997/images/big/3.webp",
+      "https://basket-25.wbbasket.ru/vol4468/part446825/446825997/images/big/4.webp",
+      "https://basket-25.wbbasket.ru/vol4468/part446825/446825997/images/big/5.webp",
+      "https://basket-25.wbbasket.ru/vol4468/part446825/446825997/images/big/6.webp",
+      "https://basket-25.wbbasket.ru/vol4468/part446825/446825997/images/big/7.webp",
+      "https://basket-25.wbbasket.ru/vol4468/part446825/446825997/images/big/8.webp",
+      "https://basket-25.wbbasket.ru/vol4468/part446825/446825997/images/big/9.webp",
+      "https://basket-25.wbbasket.ru/vol4468/part446825/446825997/images/big/10.webp",
+      "https://basket-25.wbbasket.ru/vol4468/part446825/446825997/images/big/11.webp"
+     ],
+     "video_urls": [],
+     "labels": [
+      "Распродажа",
+      "Оригинал",
+      "Выбор покупателей"
+     ],
+     "fulfillment": [
+      "seller"
+     ],
+     "match_id": "274422108"
+    },
+    {
+     "id": "1803507798",
+     "title": "Кружка керамическая подарочная для чая и кофе, 400 мл",
+     "url": "https://www.wildberries.ru/catalog/1803507798/detail.aspx",
+     "label": "желтый, белый",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "желтый, белый"
+      }
+     ],
+     "availability": "in_stock",
+     "price": 492,
+     "special_price": 477,
+     "special_price_for": "wb_wallet",
+     "old_price": 823,
+     "price_is_from": false,
+     "stock": 40,
+     "stock_precision": "at_least",
+     "delivery": [
+      {
+       "hours": 33,
+       "fee": 0
+      }
+     ],
+     "ships_from": "RU",
+     "adult": false,
+     "rating": 4.5,
+     "review_count": 22,
+     "review_count_precision": "exact",
+     "brand": {
+      "id": "18713",
+      "name": "Сималенд"
+     },
+     "seller": {
+      "id": "4550912",
+      "name": "Сима-Ленд - Эксклюзивные Товары",
+      "rating": 4.9
+     },
+     "sponsored": true,
+     "matches_query": true,
+     "position": 5,
+     "image_urls": [
+      "https://basket-51.wbbasket.ru/vol18035/part1803507/1803507798/images/big/1.webp",
+      "https://basket-51.wbbasket.ru/vol18035/part1803507/1803507798/images/big/2.webp",
+      "https://basket-51.wbbasket.ru/vol18035/part1803507/1803507798/images/big/3.webp",
+      "https://basket-51.wbbasket.ru/vol18035/part1803507/1803507798/images/big/4.webp",
+      "https://basket-51.wbbasket.ru/vol18035/part1803507/1803507798/images/big/5.webp",
+      "https://basket-51.wbbasket.ru/vol18035/part1803507/1803507798/images/big/6.webp",
+      "https://basket-51.wbbasket.ru/vol18035/part1803507/1803507798/images/big/7.webp",
+      "https://basket-51.wbbasket.ru/vol18035/part1803507/1803507798/images/big/8.webp",
+      "https://basket-51.wbbasket.ru/vol18035/part1803507/1803507798/images/big/9.webp",
+      "https://basket-51.wbbasket.ru/vol18035/part1803507/1803507798/images/big/10.webp"
+     ],
+     "video_urls": [],
+     "labels": [
+      "Распродажа"
+     ],
+     "fulfillment": [
+      "marketplace"
+     ],
+     "match_id": "346608256"
+    },
+    {
+     "id": "1013801737",
+     "title": "Кружка 350 мл с бантом подарок подруге",
+     "url": "https://www.wildberries.ru/catalog/1013801737/detail.aspx",
+     "label": "красный, бежевый, белый",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "красный, бежевый, белый"
+      }
+     ],
+     "availability": "in_stock",
+     "price": 829,
+     "special_price": 804,
+     "special_price_for": "wb_wallet",
+     "old_price": 1783,
+     "price_is_from": false,
+     "stock": 40,
+     "stock_precision": "at_least",
+     "delivery": [
+      {
+       "hours": 44,
+       "fee": 0
+      }
+     ],
+     "ships_from": "RU",
+     "adult": false,
+     "rating": 5,
+     "review_count": 440,
+     "review_count_precision": "exact",
+     "brand": {
+      "id": "901696",
+      "name": "VAZAHOME"
+     },
+     "seller": {
+      "id": "1388362",
+      "name": "VAZAHOME",
+      "rating": 5
+     },
+     "sponsored": true,
+     "matches_query": true,
+     "position": 6,
+     "image_urls": [
+      "https://basket-41.wbbasket.ru/vol10138/part1013801/1013801737/images/big/1.webp",
+      "https://basket-41.wbbasket.ru/vol10138/part1013801/1013801737/images/big/2.webp",
+      "https://basket-41.wbbasket.ru/vol10138/part1013801/1013801737/images/big/3.webp",
+      "https://basket-41.wbbasket.ru/vol10138/part1013801/1013801737/images/big/4.webp",
+      "https://basket-41.wbbasket.ru/vol10138/part1013801/1013801737/images/big/5.webp",
+      "https://basket-41.wbbasket.ru/vol10138/part1013801/1013801737/images/big/6.webp",
+      "https://basket-41.wbbasket.ru/vol10138/part1013801/1013801737/images/big/7.webp",
+      "https://basket-41.wbbasket.ru/vol10138/part1013801/1013801737/images/big/8.webp",
+      "https://basket-41.wbbasket.ru/vol10138/part1013801/1013801737/images/big/9.webp",
+      "https://basket-41.wbbasket.ru/vol10138/part1013801/1013801737/images/big/10.webp",
+      "https://basket-41.wbbasket.ru/vol10138/part1013801/1013801737/images/big/11.webp",
+      "https://basket-41.wbbasket.ru/vol10138/part1013801/1013801737/images/big/12.webp",
+      "https://basket-41.wbbasket.ru/vol10138/part1013801/1013801737/images/big/13.webp"
+     ],
+     "video_urls": [
+      "https://videonme-basket-11.wbbasket.ru/vol121/part101380/1013801737/mp4/360p/1.mp4"
+     ],
+     "labels": [
+      "Распродажа",
+      "Хорошая цена",
+      "Оригинал",
+      "Выбор покупателей"
+     ],
+     "fulfillment": [
+      "marketplace"
+     ],
+     "match_id": "652285308"
+    },
+    {
+     "id": "969692287",
+     "title": "Кружка подарочная 400 мл для чая",
+     "url": "https://www.wildberries.ru/catalog/969692287/detail.aspx",
+     "label": "белый, розовый",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "белый, розовый"
+      }
+     ],
+     "availability": "in_stock",
+     "price": 611,
+     "special_price": 592,
+     "special_price_for": "wb_wallet",
+     "old_price": 1316,
+     "price_is_from": false,
+     "stock": 40,
+     "stock_precision": "at_least",
+     "delivery": [
+      {
+       "hours": 32,
+       "fee": 0
+      }
+     ],
+     "ships_from": "RU",
+     "adult": false,
+     "rating": 4.9,
+     "review_count": 543,
+     "review_count_precision": "exact",
+     "brand": {
+      "id": "901696",
+      "name": "VAZAHOME"
+     },
+     "seller": {
+      "id": "1388362",
+      "name": "VAZAHOME",
+      "rating": 5
+     },
+     "sponsored": true,
+     "matches_query": true,
+     "position": 7,
+     "image_urls": [
+      "https://basket-41.wbbasket.ru/vol9696/part969692/969692287/images/big/1.webp",
+      "https://basket-41.wbbasket.ru/vol9696/part969692/969692287/images/big/2.webp",
+      "https://basket-41.wbbasket.ru/vol9696/part969692/969692287/images/big/3.webp",
+      "https://basket-41.wbbasket.ru/vol9696/part969692/969692287/images/big/4.webp",
+      "https://basket-41.wbbasket.ru/vol9696/part969692/969692287/images/big/5.webp",
+      "https://basket-41.wbbasket.ru/vol9696/part969692/969692287/images/big/6.webp",
+      "https://basket-41.wbbasket.ru/vol9696/part969692/969692287/images/big/7.webp",
+      "https://basket-41.wbbasket.ru/vol9696/part969692/969692287/images/big/8.webp",
+      "https://basket-41.wbbasket.ru/vol9696/part969692/969692287/images/big/9.webp",
+      "https://basket-41.wbbasket.ru/vol9696/part969692/969692287/images/big/10.webp",
+      "https://basket-41.wbbasket.ru/vol9696/part969692/969692287/images/big/11.webp",
+      "https://basket-41.wbbasket.ru/vol9696/part969692/969692287/images/big/12.webp"
+     ],
+     "video_urls": [
+      "https://videonme-basket-03.wbbasket.ru/vol31/part96969/969692287/mp4/360p/1.mp4"
+     ],
+     "labels": [
+      "Распродажа",
+      "Хорошая цена",
+      "Оригинал",
+      "Выбор покупателей"
+     ],
+     "fulfillment": [
+      "marketplace"
+     ],
+     "match_id": "668878251"
+    },
+    {
+     "id": "1722126978",
+     "title": "Кружка новогодняя керамическая 426 мл",
+     "url": "https://www.wildberries.ru/catalog/1722126978/detail.aspx",
+     "label": "белый",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "белый"
+      }
+     ],
+     "availability": "in_stock",
+     "price": 703,
+     "special_price": 681,
+     "special_price_for": "wb_wallet",
+     "old_price": 5246,
+     "price_is_from": false,
+     "stock": 40,
+     "stock_precision": "at_least",
+     "delivery": [
+      {
+       "hours": 84,
+       "fee": 0
+      }
+     ],
+     "ships_from": "RU",
+     "adult": false,
+     "rating": 5,
+     "review_count": 3,
+     "review_count_precision": "exact",
+     "brand": {
+      "id": "42925",
+      "name": "Esprado"
+     },
+     "seller": {
+      "id": "40333",
+      "name": "Esprado официальный магазин",
+      "rating": 4.9
+     },
+     "sponsored": true,
+     "matches_query": true,
+     "position": 8,
+     "image_urls": [
+      "https://basket-50.wbbasket.ru/vol17221/part1722126/1722126978/images/big/1.webp",
+      "https://basket-50.wbbasket.ru/vol17221/part1722126/1722126978/images/big/2.webp",
+      "https://basket-50.wbbasket.ru/vol17221/part1722126/1722126978/images/big/3.webp",
+      "https://basket-50.wbbasket.ru/vol17221/part1722126/1722126978/images/big/4.webp",
+      "https://basket-50.wbbasket.ru/vol17221/part1722126/1722126978/images/big/5.webp",
+      "https://basket-50.wbbasket.ru/vol17221/part1722126/1722126978/images/big/6.webp",
+      "https://basket-50.wbbasket.ru/vol17221/part1722126/1722126978/images/big/7.webp",
+      "https://basket-50.wbbasket.ru/vol17221/part1722126/1722126978/images/big/8.webp",
+      "https://basket-50.wbbasket.ru/vol17221/part1722126/1722126978/images/big/9.webp",
+      "https://basket-50.wbbasket.ru/vol17221/part1722126/1722126978/images/big/10.webp"
+     ],
+     "video_urls": [],
+     "labels": [
+      "Распродажа",
+      "Оригинал",
+      "Новинка"
+     ],
+     "fulfillment": [
+      "seller"
+     ],
+     "match_id": null
+    }
+   ],
+   "products_complete": false,
+   "incomplete_reason": "not_loaded",
+   "total": 119294,
+   "total_precision": "approximate",
+   "corrected_query": null,
+   "next_cursor": "wb.AAAAAAAAAAAAAAAAtMzrTqPI52VdXMTpaTqR-EjeJ7sHfjsdHQqJuN1-XwXTtkfdatDt15BvaZk2dEzjmvZHgzC_yBTfKuIboz1ug-O1gkds1lEumsf-fpo_7FJKN9JStcm-tct1F7vtwYSpxIfiVheHt6goUH062uTQ7Bbr4SeXcWVwrRdjEYNwWv0vJ-2bO3G81bkJGb-wrqyXdZk2luclzxLbpB7s6vEAZphOWox7jNITO-0_OpahWzrYGfi9SU6-mnJX32DL4UJjD-mNTje0uCECRX80MwK7MxZyi96fPF2bksacHnpvhavuCVXWDtQuTBs",
+   "unknown": {
+    "condition": "not_shown",
+    "variants": "not_loaded"
+   },
+   "meta": {
+    "marketplace": "wb",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-17T19:00:00Z",
+    "credits_charged": 1,
+    "credits_remaining": 999
+   }
+  }
+ },
+ "prices": {
+  "params": {
+   "marketplace": "ozon",
+   "product_ids": [
+    "6216642010",
+    "1",
+    "abc",
+    "5745760413"
+   ]
+  },
+  "body": {
+   "products": [
+    {
+     "id": "6216642010",
+     "title": "Xiaomi Смартфон 18 Pro Ростест (EAC) 12/512 ГБ, Nano-SIM, eSIM, синий",
+     "url": "https://www.ozon.ru/product/6216642010/",
+     "availability": "in_stock",
+     "price": 129990,
+     "special_price": 128690,
+     "special_price_for": "partner_banks",
+     "old_price": 139990,
+     "price_is_from": false,
+     "stock": 19,
+     "stock_precision": "approximate",
+     "delivery": [
+      {
+       "text": "Завтра",
+       "date": "2026-12-18"
+      },
+      {
+       "text": "За 30 минут",
+       "date": "2026-12-17",
+       "hours": 0.5
+      }
+     ],
+     "adult": false,
+     "rating": 4.9,
+     "review_count": 104,
+     "review_count_precision": "exact",
+     "brand": {
+      "name": "Xiaomi"
+     },
+     "image_urls": [
+      "https://ir.ozone.ru/s3/multimedia-1-b/21519957323.jpg"
+     ],
+     "labels": [
+      "Распродажа"
+     ],
+     "promotions": [
+      {
+       "kind": "sale"
+      }
+     ],
+     "variants": [
+      {
+       "id": "6216642010",
+       "variant_id": "6216642010",
+       "availability": "in_stock",
+       "price": 129990,
+       "special_price": 128690,
+       "special_price_for": "partner_banks",
+       "old_price": 139990,
+       "stock": 19,
+       "stock_precision": "approximate",
+       "delivery": [
+        {
+         "text": "Завтра",
+         "date": "2026-12-18"
+        },
+        {
+         "text": "За 30 минут",
+         "date": "2026-12-17",
+         "hours": 0.5
+        }
+       ],
+       "unknown": {
+        "options": "not_loaded"
+       }
+      }
+     ],
+     "unknown": {
+      "options": "not_loaded",
+      "seller": "not_loaded"
+     }
+    },
+    {
+     "id": "5745760413",
+     "title": "Poco Смартфон X8 8/128 ГБ, Nano-SIM, черный",
+     "url": "https://www.ozon.ru/product/5745760413/",
+     "availability": "in_stock",
+     "price": 28999,
+     "special_price": 28709,
+     "special_price_for": "partner_banks",
+     "old_price": 28999,
+     "price_is_from": false,
+     "stock": 1,
+     "stock_precision": "approximate",
+     "delivery": [
+      {
+       "text": "За 2 часа",
+       "date": "2026-12-18",
+       "hours": 2
+      }
+     ],
+     "adult": false,
+     "rating": 4.8,
+     "review_count": 25,
+     "review_count_precision": "exact",
+     "brand": {
+      "name": "Poco"
+     },
+     "image_urls": [
+      "https://ir.ozone.ru/s3/multimedia-1-y/14870911462.jpg"
+     ],
+     "labels": [
+      "Цена что надо"
+     ],
+     "promotions": [],
+     "variants": [
+      {
+       "id": "5745760413",
+       "variant_id": "5745760413",
+       "availability": "in_stock",
+       "price": 28999,
+       "special_price": 28709,
+       "special_price_for": "partner_banks",
+       "old_price": 28999,
+       "stock": 1,
+       "stock_precision": "approximate",
+       "delivery": [
+        {
+         "text": "За 2 часа",
+         "date": "2026-12-18",
+         "hours": 2
+        }
+       ],
+       "unknown": {
+        "options": "not_loaded"
+       }
+      }
+     ],
+     "unknown": {
+      "options": "not_loaded",
+      "seller": "not_loaded"
+     }
+    }
+   ],
+   "errors": [
+    {
+     "id": "1",
+     "code": "not_found"
+    },
+    {
+     "id": "abc",
+     "code": "invalid_request"
+    }
+   ],
+   "not_read": [],
+   "meta": {
+    "marketplace": "ozon",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-17T19:00:00Z",
+    "credits_charged": 2,
+    "credits_remaining": 998
+   }
+  }
+ },
+ "wb_prices": {
+  "params": {
+   "marketplace": "wb",
+   "product_ids": [
+    "152540730",
+    "50000000",
+    "1313776942"
+   ]
+  },
+  "body": {
+   "products": [
+    {
+     "id": "152540730",
+     "title": "Кроссовки спортивные на платформе демисезонные",
+     "url": "https://www.wildberries.ru/catalog/152540730/detail.aspx",
+     "label": "белый",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "белый"
+      }
+     ],
+     "availability": "in_stock",
+     "price": 1107,
+     "special_price": 1073,
+     "special_price_for": "wb_wallet",
+     "old_price": 2928,
+     "price_is_from": true,
+     "cheapest_variant_id": "285949180",
+     "cheapest_variant_value": "45",
+     "stock": 361,
+     "stock_precision": "at_least",
+     "delivery": [
+      {
+       "hours": 29,
+       "fee": 0
+      }
+     ],
+     "ships_from": "RU",
+     "adult": false,
+     "rating": 4.8,
+     "review_count": 154379,
+     "review_count_precision": "exact",
+     "brand": {
+      "id": "263556",
+      "name": "JOYCITY"
+     },
+     "seller": {
+      "id": "1418867",
+      "name": "JOYCITY",
+      "rating": 4.8
+     },
+     "image_urls": [
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/1.webp"
+     ],
+     "labels": [
+      "Распродажа",
+      "Хорошая цена",
+      "Оригинал",
+      "Выбор покупателей"
+     ],
+     "promotions": [],
+     "fulfillment": [
+      "marketplace"
+     ],
+     "match_id": "230503430",
+     "variants": [
+      {
+       "id": "152540730",
+       "variant_id": "256103181",
+       "label": "белый • 36",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "36"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 56,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "256103182",
+       "label": "белый • 37",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "37"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 56,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "256103183",
+       "label": "белый • 38",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "38"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 44,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "256103184",
+       "label": "белый • 39",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "39"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 44,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "256103185",
+       "label": "белый • 40",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "40"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 44,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "256103186",
+       "label": "белый • 41",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "41"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 44,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "285949177",
+       "label": "белый • 42",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "42"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 1,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 56,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "285949178",
+       "label": "белый • 43",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "43"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 29,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "285949179",
+       "label": "белый • 44",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "44"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 29,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "285949180",
+       "label": "белый • 45",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "45"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1107,
+       "special_price": 1073,
+       "special_price_for": "wb_wallet",
+       "old_price": 2928,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 29,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "286814468",
+       "label": "белый • 35",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "35"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 56,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "375171979",
+       "label": "белый • 46",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "46"
+        }
+       ],
+       "availability": "unavailable",
+       "price": null,
+       "special_price": null,
+       "delivery": [],
+       "unknown": {
+        "stock": "not_shown"
+       }
+      }
+     ]
+    },
+    {
+     "id": "1313776942",
+     "title": "ПЛАСТИЛИНОВЫЙ Кружка с именем или прозвищем",
+     "url": "https://www.wildberries.ru/catalog/1313776942/detail.aspx",
+     "label": "белый",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "белый"
+      }
+     ],
+     "availability": "in_stock",
+     "price": 746,
+     "special_price": 723,
+     "special_price_for": "wb_wallet",
+     "old_price": 1784,
+     "price_is_from": false,
+     "stock": 36,
+     "stock_precision": "at_least",
+     "delivery": [
+      {
+       "hours": 117,
+       "fee": 0
+      }
+     ],
+     "ships_from": "RU",
+     "adult": false,
+     "rating": null,
+     "review_count": 0,
+     "review_count_precision": "exact",
+     "brand": null,
+     "seller": {
+      "id": "362012",
+      "name": "Нейро-Кружки",
+      "rating": 4.9
+     },
+     "image_urls": [
+      "https://basket-45.wbbasket.ru/vol13137/part1313776/1313776942/images/big/1.webp"
+     ],
+     "labels": [],
+     "promotions": [],
+     "fulfillment": [
+      "seller"
+     ],
+     "match_id": "1063339543",
+     "variants": [
+      {
+       "id": "1313776942",
+       "variant_id": "1313776942",
+       "label": "белый",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 746,
+       "special_price": 723,
+       "special_price_for": "wb_wallet",
+       "old_price": 1784,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 117,
+         "fee": 0
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "id": "50000000",
+     "code": "not_found"
+    }
+   ],
+   "not_read": [],
+   "unknown": {
+    "condition": "not_shown"
+   },
+   "meta": {
+    "marketplace": "wb",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-17T19:00:00Z",
+    "credits_charged": 2,
+    "credits_remaining": 998
+   }
+  }
+ },
+ "product": {
+  "params": {
+   "marketplace": "ozon",
+   "product_ids": "6216642010"
+  },
+  "body": {
+   "products": [
+    {
+     "id": "6216642010",
+     "title": "Xiaomi Смартфон 18 Pro Ростест (EAC) 12/512 ГБ, Nano-SIM, eSIM, синий",
+     "url": "https://www.ozon.ru/product/6216642010/",
+     "label": "Cosmic Blue • 512 ГБ",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "Cosmic Blue"
+      },
+      {
+       "name": "Встроенная память",
+       "value": "512 ГБ"
+      }
+     ],
+     "availability": "in_stock",
+     "price": 129990,
+     "special_price": 128690,
+     "special_price_for": "partner_banks",
+     "old_price": 139990,
+     "price_is_from": false,
+     "stock": 19,
+     "stock_precision": "approximate",
+     "delivery": [
+      {
+       "text": "Завтра",
+       "date": "2026-12-18"
+      },
+      {
+       "text": "От 3 часов",
+       "date": "2026-12-18",
+       "hours": 3
+      }
+     ],
+     "return_policy": "within_days",
+     "return_days": 15,
+     "adult": false,
+     "rating": 4.9,
+     "review_count": 104,
+     "review_count_precision": "exact",
+     "brand": {
+      "id": "32686750",
+      "name": "Xiaomi"
+     },
+     "seller": {
+      "id": "0",
+      "name": "Ozon"
+     },
+     "category": {
+      "id": "15502",
+      "name": "Смартфоны"
+     },
+     "characteristics": {
+      "Обязательные программы предустановлены": "Да",
+      "Диагональ экрана, дюймы": "6.4",
+      "Емкость аккумулятора, мАч": "6000",
+      "Основной материал корпуса": "Металл",
+      "Беспроводные интерфейсы": "Bluetooth NFC Wi-Fi",
+      "Разрешение экрана": "2608x1200",
+      "Число ядер процессора": "8",
+      "Оперативная память": "12 ГБ",
+      "Встроенная память": "512 ГБ",
+      "Разрешение основной камеры, Мпикс": "200",
+      "Цвет": "Cosmic Blue",
+      "Тип": "Смартфон",
+      "Версия смартфона": "Ростест (EAC)",
+      "Восстановленный": "Нет",
+      "Операционная система": "Android",
+      "Частота обновления экрана, Гц": "120 Гц",
+      "Технология матрицы": "AMOLED",
+      "Бренд процессора": "Qualcomm",
+      "Стандарты связи": "5G",
+      "Форм-фактор SIM": "Nano-SIM eSIM",
+      "Поддержка eSim": "eSIM+SIM",
+      "Число физических SIM-карт": "2",
+      "Модуль связи Bluetooth": "6.0",
+      "Модуль связи WiFi": "7 (802.11be)",
+      "Встроенные датчики": "Сканер отпечатка пальца",
+      "Аутентификация": "Распознавание лица Сканер отпечатка",
+      "Навигация": "A-GPS GPS GALILEO Beidou ГЛОНАСС",
+      "Интерфейсы": "USB Type-C",
+      "Слот для карты памяти": "Нет",
+      "Стабилизация": "OIS (оптическая стабилизация)",
+      "Количество основных камер": "3",
+      "Разрешение фронтальной (селфи) камеры, Мпикс": "50",
+      "Качество видео": "3840x2160 4K",
+      "Тип корпуса": "Моноблок",
+      "Степень защиты": "IP68",
+      "Функции зарядки": "Беспроводная зарядка Быстрая зарядка",
+      "Размеры, мм": "151,8×72×8,56",
+      "Вес товара, г": "208",
+      "Гарантия": "2 года",
+      "Комплектация": "Смартфон, зарядный блок, кабель USB-C",
+      "Страна-изготовитель": "Китай"
+     },
+     "image_count": 12,
+     "image_urls": [
+      "https://ir.ozone.ru/s3/multimedia-1-b/21519957323.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-l/21514344501.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-u/20931541518.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-z/20931533171.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-m/20931533230.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-c/20931533220.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-g/20931533224.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-9/20931533217.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-6/20931533214.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-i/20931533190.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-v/20931549943.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-c/13270944396.jpg"
+     ],
+     "video_urls": [],
+     "description": "ДИЗАЙН\n\nФлагманская эстетика, исключительное мастерство\n\nЧетыре изысканных цвета\n\nНеповторимая элегантность\n\nВсе важное под рукой\n\nВсё необходимое — с первого взгляда\n\nСелфи с помощью заднего дисплея\n\nЗадний дисплей обеспечивает предпросмотр в реальном времени для удобного кадрирования. Используйте жест открытой ладонью, чтобы запустить обратный отсчёт для съёмки.\n\nГрупповые селфи с помощью заднего дисплея\n\nКамера автоматически переключается с широкоугольного на сверхширокоугольный режим для групповых фото. 50 Мп камера с улучшением для нескольких людей делает чёткие и детализированные групповые снимки.\n\nСъёмка влога с помощью заднего дисплея\n\nПлавно переключайтесь между фронтальной и тыльной камерами, записывайте видео в двух ракурсах, 8K при 30 кадрах/с и Dolby Vision для материалов профессионального качества.\n\nРежим фотобудки на заднем дисплее\n\nВыбирайте из множества креативных шаблонов и легко запечатлевайте весёлые моменты.\n\nКАМЕРА\n\nСистема камер Leica с двумя 200-Мп модулями\n\n200 Мп\n\nОсновная камера Leica 200 Мп\n\nМатрица Light Fusion 960\n\nДатчик изображения нового поколения Light Fusion 960 фиксирует множество деталей как в тенях, так и на светлых участках, обеспечивая естественное изображение даже в сложных условиях: при контровом свете, высоком контрасте или слабом освещении.\n\nТелефото камера Leica 200 Мп\n\nЧёткость на любом расстоянии\n\nОт портретов, снятых с классическим фокусным расстоянием 75 мм, до макросъемки с расстояния всего 12 см и объектов, расположенных далеко, — получайте изображения поразительной четкости в самом широком диапазоне дистанций съемки.\n\nСовершенно новый портретный режим Leica\n\nПродвинутая оптимизация изображения обеспечивает более естественную глубину резкости и объём в портретной съёмке. Мелкие детали кожи сохраняются — результат яркий и естественный.\n\nДИСПЛЕЙ\n\nСовершенно новый опыт просмотра\n\nПРОИЗВОДИТЕЛЬНОСТЬ\n\nФлагманская производительность\n\nSnapdragon® 8 Elite Gen 6\n\n2-нм техпроцесс\n\nБлагодаря передовому процессору Snapdragon® 8 Elite Gen 6 — лучшему в отрасли — смартфон Xiaomi 18 Pro обеспечивает высокую производительность и расширенные возможности вычислений на базе ИИ, гарантируя плавную многозадачность, точную работу ИИ непосредственно на устройстве и быстродействие, свойственное флагманским моделям.\n\nКремний-углеродный аккумулятор Xiaomi\n\nHyperCharge 90 Вт\n\nБеспроводная HyperCharge 50 Вт ²⁰ ²¹ ²²\n\nОффлайн коммуникация Xiaomi \n\nСовершайте голосовые звонки на расстоянии более километра даже без подключения к сети. ²⁴ ²⁵ ²⁶\n\nМаркировка\nТовар подлежит маркировке, которая подтверждает его происхождение. Продавец гарантировал её нанесение",
+     "description_image_urls": [
+      "https://ir.ozone.ru/s3/multimedia-1-1/21514507237.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-0/21725036388.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-8/21514513292.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-y/21514514758.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-k/21514517984.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-a/21514508182.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-l/21514516509.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-g/21514512400.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-4/21514513648.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-x/21514511697.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-2/21514510262.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-r/21514523535.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-8/21514512248.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-b/21514518623.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-w/21514517708.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-e/21514505846.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-9/21514509621.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-c/21514508004.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-9/21514506561.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-a/21514514338.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-l/21514513917.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-t/21514508957.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-g/21514516936.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-j/21514509091.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-o/21514509276.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-z/21514510835.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-f/21514515315.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-b/21514515923.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-e/21514518698.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-k/21514509668.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-n/21514509131.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-m/21514511434.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-x/21514510617.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-7/21514516387.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-u/21514505574.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-f/21514516107.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-n/21514512695.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-v/21514508203.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-1/21514515877.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-s/21514509316.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-n/21514504847.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-1/21514514833.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-8/21725032076.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-x/21725029473.jpg",
+      "https://ir.ozone.ru/s3/multimedia-1-2/21725030450.jpg"
+     ],
+     "labels": [
+      "Распродажа",
+      "Кешбэк ozon 💙",
+      "Доступно в Селекте",
+      "Чехол в Подарок",
+      "Цена что надо"
+     ],
+     "promotions": [
+      {
+       "kind": "sale",
+       "text": "Распродажа",
+       "ends_on": "2026-12-29"
+      }
+     ],
+     "question_count": 116,
+     "price_below_last_month": true,
+     "documents_checked": true,
+     "brand_verified": true,
+     "axis_count": 2,
+     "axes": [
+      "Цвет",
+      "Встроенная память"
+     ],
+     "family_size": 8,
+     "family_ids_complete": true,
+     "variants_complete": false,
+     "variants": [
+      {
+       "id": "6216642010",
+       "variant_id": "6216642010",
+       "label": "Cosmic Blue • 512 ГБ",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "Cosmic Blue"
+        },
+        {
+         "name": "Встроенная память",
+         "value": "512 ГБ"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 129990,
+       "special_price": 128690,
+       "special_price_for": "partner_banks",
+       "old_price": 139990,
+       "stock": 19,
+       "stock_precision": "approximate",
+       "delivery": [
+        {
+         "text": "Завтра",
+         "date": "2026-12-18"
+        },
+        {
+         "text": "От 3 часов",
+         "date": "2026-12-18",
+         "hours": 3
+        }
+       ]
+      },
+      {
+       "id": "6216640568",
+       "variant_id": "6216640568",
+       "availability": "in_stock",
+       "unknown": {
+        "price": "not_loaded",
+        "stock": "not_loaded",
+        "delivery": "not_loaded",
+        "options": "not_loaded"
+       }
+      },
+      {
+       "id": "6216641766",
+       "variant_id": "6216641766",
+       "availability": "in_stock",
+       "unknown": {
+        "price": "not_loaded",
+        "stock": "not_loaded",
+        "delivery": "not_loaded",
+        "options": "not_loaded"
+       }
+      },
+      {
+       "id": "6216641687",
+       "variant_id": "6216641687",
+       "availability": "in_stock",
+       "unknown": {
+        "price": "not_loaded",
+        "stock": "not_loaded",
+        "delivery": "not_loaded",
+        "options": "not_loaded"
+       }
+      },
+      {
+       "id": "6216643284",
+       "variant_id": "6216643284",
+       "availability": "in_stock",
+       "unknown": {
+        "price": "not_loaded",
+        "stock": "not_loaded",
+        "delivery": "not_loaded",
+        "options": "not_loaded"
+       }
+      },
+      {
+       "id": "6216641536",
+       "variant_id": "6216641536",
+       "availability": "in_stock",
+       "unknown": {
+        "price": "not_loaded",
+        "stock": "not_loaded",
+        "delivery": "not_loaded",
+        "options": "not_loaded"
+       }
+      },
+      {
+       "id": "6715226965",
+       "variant_id": "6715226965",
+       "availability": "in_stock",
+       "unknown": {
+        "price": "not_loaded",
+        "stock": "not_loaded",
+        "delivery": "not_loaded",
+        "options": "not_loaded"
+       }
+      },
+      {
+       "id": "6216642011",
+       "variant_id": "6216642011",
+       "availability": "in_stock",
+       "unknown": {
+        "price": "not_loaded",
+        "stock": "not_loaded",
+        "delivery": "not_loaded",
+        "options": "not_loaded"
+       }
+      }
+     ],
+     "unknown": {
+      "other_seller_count": "not_loaded"
+     }
+    }
+   ],
+   "errors": [],
+   "not_read": [],
+   "meta": {
+    "marketplace": "ozon",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-17T19:00:00Z",
+    "credits_charged": 2,
+    "credits_remaining": 998
+   }
+  }
+ },
+ "wb_product": {
+  "params": {
+   "marketplace": "wb",
+   "product_ids": "152540730"
+  },
+  "body": {
+   "products": [
+    {
+     "id": "152540730",
+     "title": "Кроссовки спортивные на платформе демисезонные",
+     "url": "https://www.wildberries.ru/catalog/152540730/detail.aspx",
+     "label": "белый",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "белый"
+      }
+     ],
+     "availability": "in_stock",
+     "price": 1107,
+     "special_price": 1073,
+     "special_price_for": "wb_wallet",
+     "old_price": 2928,
+     "price_is_from": true,
+     "cheapest_variant_id": "285949180",
+     "cheapest_variant_value": "45",
+     "stock": 361,
+     "stock_precision": "at_least",
+     "delivery": [
+      {
+       "hours": 29,
+       "fee": 0
+      }
+     ],
+     "return_policy": "within_days",
+     "return_days": 14,
+     "ships_from": "RU",
+     "chestny_znak": true,
+     "adult": false,
+     "rating": 4.8,
+     "review_count": 154379,
+     "review_count_precision": "exact",
+     "brand": {
+      "id": "263556",
+      "name": "JOYCITY"
+     },
+     "seller": {
+      "id": "1418867",
+      "name": "JOYCITY",
+      "rating": 4.8
+     },
+     "category": {
+      "name": "Кроссовки"
+     },
+     "characteristics": {
+      "Цвет": "белый",
+      "Пол": "Женский",
+      "Состав": "экокожа; искусственная кожа",
+      "Материал верха обуви": "экокожа",
+      "Сезон": "Демисезон",
+      "Материал стельки": "текстиль",
+      "Материал подкладки обуви": "текстиль",
+      "Материал подошвы обуви": "резина",
+      "Полнота обуви (EUR)": "F (6)",
+      "Высота подошвы": "3 см",
+      "Вид застежки": "шнуровка; завязки",
+      "Метод крепления подошвы": "клеевой",
+      "Уход за обувью": "сухая чистка; чистка специализированным средством; стирка запрещена",
+      "Комплектация": "кроссовки - 1 пара; кеды 1 пара",
+      "Страна производства": "Китай",
+      "Вес (г)": "693 г",
+      "Гарантийный срок": "1 мес"
+     },
+     "image_count": 23,
+     "image_urls": [
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/1.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/2.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/3.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/4.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/5.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/6.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/7.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/8.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/9.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/10.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/11.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/12.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/13.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/14.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/15.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/16.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/17.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/18.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/19.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/20.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/21.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/22.webp",
+      "https://basket-10.wbbasket.ru/vol1525/part152540/152540730/images/big/23.webp"
+     ],
+     "video_urls": [
+      "https://videonme-basket-08.wbbasket.ru/vol90/part15254/152540730/mp4/360p/1.mp4"
+     ],
+     "description": "Кроссовки унисекс на высокой белой подошве с удобной шнуровкой  – это идеальная обувь для прогулок по городу в весенний, летний, теплые осенние дни и демисезон. Тканевые мягкие стельки делают школьные кеды отличным вариантом сменной обуви для носки в школу, на занятия физкультурой в спортзале. Облегченные повседневные рабочие кроссовки - это лучший вариант для офиса на каждый день, ведь носочная часть оснащена перфорацией – сеткой для обеспечения вентиляции и доступа воздуха к ногам. И в отличие от кроссовок другого цвета, белые подходят для завершения яркого образа в любой гамме и стиле – классика, деловой, кэжуал, спортивный, молодежный, уличный. Только для соответствующего случая нужно подобрать подходящие аксессуары и украшения. Стильные низкие классические кеды премиум - качества с нескользящей подошвой самые универсальные среди различных моделей обуви – они одновременно и туристические, и танцевальные, и тренировочные, и для ходьбы на работу. Кроссовки для мужчин станут отличным подарком, женщине понравятся форсы белые на день рождения или другое праздничное событие.",
+     "size_table": {
+      "columns": [
+       "RU",
+       "Длина стопы, в см"
+      ],
+      "rows": [
+       {
+        "variant_id": "286814468",
+        "cells": [
+         "35",
+         "22-22.5"
+        ]
+       },
+       {
+        "variant_id": "256103181",
+        "cells": [
+         "36",
+         "22.5-23"
+        ]
+       },
+       {
+        "variant_id": "256103182",
+        "cells": [
+         "37",
+         "23-23.5"
+        ]
+       },
+       {
+        "variant_id": "256103183",
+        "cells": [
+         "38",
+         "24-24.5"
+        ]
+       },
+       {
+        "variant_id": "256103184",
+        "cells": [
+         "39",
+         "24.5-25"
+        ]
+       },
+       {
+        "variant_id": "256103185",
+        "cells": [
+         "40",
+         "25-25.5"
+        ]
+       },
+       {
+        "variant_id": "256103186",
+        "cells": [
+         "41",
+         "26-26.5"
+        ]
+       },
+       {
+        "variant_id": "285949177",
+        "cells": [
+         "42",
+         "26.5-27"
+        ]
+       },
+       {
+        "variant_id": "285949178",
+        "cells": [
+         "43",
+         "27-27.5"
+        ]
+       },
+       {
+        "variant_id": "285949179",
+        "cells": [
+         "44",
+         "28-28.5"
+        ]
+       },
+       {
+        "variant_id": "285949180",
+        "cells": [
+         "45",
+         "28.5-29"
+        ]
+       },
+       {
+        "variant_id": "375171979",
+        "cells": [
+         "46",
+         "29-29.5"
+        ]
+       }
+      ]
+     },
+     "labels": [
+      "Распродажа",
+      "Хорошая цена",
+      "Оригинал",
+      "Выбор покупателей"
+     ],
+     "promotions": [],
+     "warehouses": [
+      {
+       "country": "RU",
+       "owner": "marketplace",
+       "stock": 144,
+       "stock_precision": "at_least"
+      },
+      {
+       "country": "RU",
+       "owner": "marketplace",
+       "stock": 109,
+       "stock_precision": "at_least"
+      },
+      {
+       "country": "RU",
+       "owner": "marketplace",
+       "stock": 108,
+       "stock_precision": "at_least"
+      }
+     ],
+     "fulfillment": [
+      "marketplace"
+     ],
+     "vendor_code": "K21_white",
+     "package_weight_kg": 0.847,
+     "created_at": "2023-03-22T12:46:49Z",
+     "match_id": "230503430",
+     "documents_checked": true,
+     "family_size": 3,
+     "family_ids_complete": true,
+     "variants_complete": false,
+     "variants": [
+      {
+       "id": "152540730",
+       "variant_id": "256103181",
+       "label": "белый • 36",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "36"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 56,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "256103182",
+       "label": "белый • 37",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "37"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 56,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "256103183",
+       "label": "белый • 38",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "38"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 44,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "256103184",
+       "label": "белый • 39",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "39"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 44,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "256103185",
+       "label": "белый • 40",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "40"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 44,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "256103186",
+       "label": "белый • 41",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "41"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 44,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "285949177",
+       "label": "белый • 42",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "42"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 1,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 56,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "285949178",
+       "label": "белый • 43",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "43"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 29,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "285949179",
+       "label": "белый • 44",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "44"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 29,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "285949180",
+       "label": "белый • 45",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "45"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1107,
+       "special_price": 1073,
+       "special_price_for": "wb_wallet",
+       "old_price": 2928,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 29,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "286814468",
+       "label": "белый • 35",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "35"
+        }
+       ],
+       "availability": "in_stock",
+       "price": 1373,
+       "special_price": 1331,
+       "special_price_for": "wb_wallet",
+       "old_price": 3630,
+       "stock": 36,
+       "stock_precision": "at_least",
+       "delivery": [
+        {
+         "hours": 56,
+         "fee": 0
+        }
+       ]
+      },
+      {
+       "id": "152540730",
+       "variant_id": "375171979",
+       "label": "белый • 46",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "белый"
+        },
+        {
+         "name": "Размер",
+         "value": "46"
+        }
+       ],
+       "availability": "unavailable",
+       "price": null,
+       "special_price": null,
+       "delivery": [],
+       "unknown": {
+        "stock": "not_shown"
+       }
+      },
+      {
+       "id": "171863192",
+       "title": "Кроссовки спортивные легкие на платформе",
+       "label": "черный",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "черный"
+        }
+       ],
+       "availability": "in_stock",
+       "unknown": {
+        "variant_id": "not_loaded",
+        "price": "not_loaded",
+        "stock": "not_loaded",
+        "delivery": "not_loaded"
+       }
+      },
+      {
+       "id": "323141183",
+       "title": "Кроссовки спортивные демисезонные с белой подошвой",
+       "label": "черный, белый",
+       "options": [
+        {
+         "name": "Цвет",
+         "value": "черный, белый"
+        }
+       ],
+       "availability": "in_stock",
+       "unknown": {
+        "variant_id": "not_loaded",
+        "price": "not_loaded",
+        "stock": "not_loaded",
+        "delivery": "not_loaded"
+       }
+      }
+     ],
+     "unknown": {
+      "axes": "not_shown"
+     }
+    }
+   ],
+   "errors": [],
+   "not_read": [],
+   "unknown": {
+    "other_seller_count": "not_loaded",
+    "condition": "not_shown"
+   },
+   "meta": {
+    "marketplace": "wb",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-17T19:00:00Z",
+    "credits_charged": 1,
+    "credits_remaining": 999
+   }
+  }
+ },
+ "reviews": {
+  "params": {
+   "marketplace": "ozon",
+   "product_id": "643726547",
+   "limit": "3"
+  },
+  "body": {
+   "summary": {
+    "rating": 4.9,
+    "review_count": 229557,
+    "review_count_precision": "exact",
+    "by_rating": {
+     "1": 1933,
+     "2": 1279,
+     "3": 2963,
+     "4": 13124,
+     "5": 210258
+    },
+    "aspects": [
+     {
+      "name": "Крепость",
+      "values": [
+       {
+        "name": "Нормальный",
+        "percent": 77
+       },
+       {
+        "name": "Крепкий",
+        "percent": 18
+       },
+       {
+        "name": "Слабый",
+        "percent": 4
+       }
+      ]
+     },
+     {
+      "name": "Ароматность",
+      "values": [
+       {
+        "name": "Ароматный",
+        "percent": 73
+       },
+       {
+        "name": "Нормальный",
+        "percent": 24
+       },
+       {
+        "name": "Без запаха",
+        "percent": 3
+       }
+      ]
+     },
+     {
+      "name": "Вкус",
+      "values": [
+       {
+        "name": "Насыщенный",
+        "percent": 67
+       },
+       {
+        "name": "Нормальный",
+        "percent": 30
+       },
+       {
+        "name": "Безвкусный",
+        "percent": 3
+       }
+      ]
+     }
+    ],
+    "matching_count": 229557,
+    "readable_count": 99
+   },
+   "returned_count": 3,
+   "reviews": [
+    {
+     "id": "r_c16d3e0cde884cd15990",
+     "product_id": "643726547",
+     "rating": 5,
+     "label": "1 • 1000 • Бразилия Серрадо",
+     "options": [
+      {
+       "name": "Единиц в одном товаре",
+       "value": "1"
+      },
+      {
+       "name": "Вес товара, г",
+       "value": "1000"
+      },
+      {
+       "name": "Название вкуса",
+       "value": "Бразилия Серрадо"
+      }
+     ],
+     "text": "Беру второй раз. Обжарка свежая, пачка плотная, с клапаном. И в турке, и в гейзерной кофеварке получается хорошо",
+     "tags": [
+      "Крепость: нормальный"
+     ],
+     "date": "2026-12-23",
+     "author": "Мария К.",
+     "likes": 0,
+     "not_in_rating": null,
+     "image_count": 3,
+     "image_urls": [
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-1.jpeg",
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-2.jpeg",
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-3.jpeg"
+     ],
+     "video_count": 1,
+     "video_urls": [
+      "https://v-1.ozone.ru/vod/video-0/01A00000000000000000000001/asset_1_h264.mp4"
+     ],
+     "seller_reply": null,
+     "comments": []
+    },
+    {
+     "id": "r_f533e968b3869fe406d0",
+     "product_id": "643726547",
+     "rating": 5,
+     "label": "1 • 1000 • Бразилия Серрадо",
+     "options": [
+      {
+       "name": "Единиц в одном товаре",
+       "value": "1"
+      },
+      {
+       "name": "Вес товара, г",
+       "value": "1000"
+      },
+      {
+       "name": "Название вкуса",
+       "value": "Бразилия Серрадо"
+      }
+     ],
+     "text": "Отличный!",
+     "tags": [],
+     "date": "2026-12-23",
+     "author": "Алексей П.",
+     "likes": 0,
+     "not_in_rating": null,
+     "image_count": 1,
+     "image_urls": [
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-4.jpeg"
+     ],
+     "video_count": 1,
+     "video_urls": [
+      "https://v-1.ozone.ru/vod/video-0/01A00000000000000000000001/asset_1_h264.mp4"
+     ],
+     "seller_reply": null,
+     "comments": []
+    },
+    {
+     "id": "r_ef9ea3297435b9ab2912",
+     "product_id": "643726547",
+     "rating": 5,
+     "label": "1 • 1000 • Бразилия Серрадо",
+     "options": [
+      {
+       "name": "Единиц в одном товаре",
+       "value": "1"
+      },
+      {
+       "name": "Вес товара, г",
+       "value": "1000"
+      },
+      {
+       "name": "Название вкуса",
+       "value": "Бразилия Серрадо"
+      }
+     ],
+     "text": "Вкус мягкий, без горечи, аромат на всю кухню. Закажу ещё",
+     "tags": [],
+     "date": "2026-12-22",
+     "author": "Ольга С.",
+     "likes": 2,
+     "not_in_rating": null,
+     "image_count": 6,
+     "image_urls": [
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-5.jpeg",
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-6.jpeg",
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-7.jpeg",
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-8.jpeg",
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-9.jpeg",
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-10.jpeg"
+     ],
+     "video_count": 0,
+     "video_urls": [],
+     "seller_reply": null,
+     "comments": []
+    }
+   ],
+   "reviews_complete": false,
+   "incomplete_reason": "not_loaded",
+   "next_cursor": "ozon.AAAAAAAAAAAAAAAAtMwDSiHIZ3RdH3RuLhRrcnwtCckxZHJiAWSL1wtqd9FSlK0qsmWj6rrvNp3YFouwYRpMN7_wWMnRjMFd1XK2wSZXpNckEuOOxRpDIxt6dLegxCnCbGgLRUR5n6UzPf30bNGvMGavAGxik-E1jvKR2zQ_690yz02oV_Z-B9C36VMzIEiPncGjFZ9LgTboUE2ZmYntmIT-subBDEcKzIJmqAEtYK5lpV1EmjOb1dSft-VXNAKyB2Tgt2B9BqkfmTB6EnL7MZf3Ye6UYZVGs-x67uSt9oqrwnxM7C4yCbHB03J1rkP5reN0Dj2ISIIu-L7ePAm0u-IC_WnB0ENtroG8M7wJh3a0AeeA_m_aEIG0c-VONF8m56pBvxlXh8qCoW16xXdcW8QkT8dsfnEDr5buFZay5UrIAB-dsAPDFVHFFzI2rhLKSXGGQBbG9bHcoXqF4aTNhqoHgABXNITm04CuH3dIIsm8QrpDCQBslfAw4IDpRX6_60Zs-kqbVAtII2lvHr8uyFQYMWljJeteqgPxpZjjxwZoBOwH1LuYto1a",
+   "meta": {
+    "marketplace": "ozon",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-23T19:00:00Z",
+    "credits_charged": 1,
+    "credits_remaining": 999
+   }
+  }
+ },
+ "reviews_comments": {
+  "params": {
+   "marketplace": "ozon",
+   "product_id": "643726547",
+   "sort": "rating_asc",
+   "limit": "3",
+   "include": "seller_reply,comments"
+  },
+  "body": {
+   "summary": {
+    "rating": 4.9,
+    "review_count": 229557,
+    "review_count_precision": "exact",
+    "by_rating": {
+     "1": 1933,
+     "2": 1279,
+     "3": 2963,
+     "4": 13124,
+     "5": 210258
+    },
+    "aspects": [
+     {
+      "name": "Крепость",
+      "values": [
+       {
+        "name": "Нормальный",
+        "percent": 77
+       },
+       {
+        "name": "Крепкий",
+        "percent": 18
+       },
+       {
+        "name": "Слабый",
+        "percent": 4
+       }
+      ]
+     },
+     {
+      "name": "Ароматность",
+      "values": [
+       {
+        "name": "Ароматный",
+        "percent": 73
+       },
+       {
+        "name": "Нормальный",
+        "percent": 24
+       },
+       {
+        "name": "Без запаха",
+        "percent": 3
+       }
+      ]
+     },
+     {
+      "name": "Вкус",
+      "values": [
+       {
+        "name": "Насыщенный",
+        "percent": 67
+       },
+       {
+        "name": "Нормальный",
+        "percent": 30
+       },
+       {
+        "name": "Безвкусный",
+        "percent": 3
+       }
+      ]
+     }
+    ],
+    "matching_count": 229557,
+    "readable_count": 99
+   },
+   "returned_count": 3,
+   "reviews": [
+    {
+     "id": "r_f693ea30aec8024d9b42",
+     "product_id": "643775232",
+     "rating": null,
+     "label": "1 • 250 • Бразилия Серрадо",
+     "options": [
+      {
+       "name": "Единиц в одном товаре",
+       "value": "1"
+      },
+      {
+       "name": "Вес товара, г",
+       "value": "250"
+      },
+      {
+       "name": "Название вкуса",
+       "value": "Бразилия Серрадо"
+      }
+     ],
+     "text": "Коробку привезли мятой, одна пачка надорвана",
+     "tags": [],
+     "date": "2026-12-23",
+     "author": "Павел Г.",
+     "likes": 0,
+     "not_in_rating": "about_delivery",
+     "image_count": 4,
+     "image_urls": [
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-11.jpeg",
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-12.jpeg",
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-13.jpeg",
+      "https://ir.ozone.ru/s3/rp-photo-0/photo-14.jpeg"
+     ],
+     "video_count": 0,
+     "video_urls": [],
+     "seller_reply": {
+      "text": "Здравствуйте! Жаль, что пачка надорвана. Возврат уже оформлен.",
+      "date": "2026-12-23"
+     },
+     "comments": [
+      {
+       "text": "Спасибо, деньги пришли.",
+       "author_type": "buyer",
+       "date": "2026-12-23"
+      },
+      {
+       "text": "Добрый день! Упаковку проверит служба контроля качества.",
+       "author_type": "marketplace",
+       "date": "2026-12-23"
+      },
+      {
+       "text": "У меня дошло целым.",
+       "author_type": "buyer",
+       "date": "2026-12-23"
+      },
+      {
+       "text": "И у меня.",
+       "author_type": "buyer",
+       "date": "2026-12-23"
+      },
+      {
+       "text": "А у меня с вмятиной.",
+       "author_type": "buyer",
+       "date": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "id": "r_ee587f498afeee53ec0c",
+     "product_id": "981542404",
+     "rating": 1,
+     "label": "1 • 1000 • Гватемала Фуэго",
+     "options": [
+      {
+       "name": "Единиц в одном товаре",
+       "value": "1"
+      },
+      {
+       "name": "Вес товара, г",
+       "value": "1000"
+      },
+      {
+       "name": "Название вкуса",
+       "value": "Гватемала Фуэго"
+      }
+     ],
+     "text": "Кислый вкус, ожидал другого",
+     "tags": [],
+     "date": "2026-12-23",
+     "author": "Дмитрий Н.",
+     "likes": 0,
+     "not_in_rating": null,
+     "image_count": 0,
+     "image_urls": [],
+     "video_count": 0,
+     "video_urls": [],
+     "seller_reply": null,
+     "comments": []
+    },
+    {
+     "id": "r_cc620ab85f90a4955c5c",
+     "product_id": "231701830",
+     "rating": 1,
+     "label": "1 • 250 • Эфиопия Иргачефф",
+     "options": [
+      {
+       "name": "Единиц в одном товаре",
+       "value": "1"
+      },
+      {
+       "name": "Вес товара, г",
+       "value": "250"
+      },
+      {
+       "name": "Название вкуса",
+       "value": "Эфиопия Иргачефф"
+      }
+     ],
+     "text": "Горчит",
+     "tags": [
+      "Ароматность: нормальный",
+      "Вкус: безвкусный",
+      "Крепость: нормальный"
+     ],
+     "date": "2026-12-23",
+     "author": "Ирина Б.",
+     "likes": 0,
+     "not_in_rating": null,
+     "image_count": 0,
+     "image_urls": [],
+     "video_count": 0,
+     "video_urls": [],
+     "seller_reply": {
+      "text": "Добрый день! Мы передали ваш отзыв в отдел обжарки.",
+      "date": "2026-12-23"
+     },
+     "comments": []
+    }
+   ],
+   "reviews_complete": false,
+   "incomplete_reason": "not_loaded",
+   "next_cursor": "ozon.AAAAAAAAAAAAAAAAtMwDSifIZwRdX3SuLjSkU_VTjoVgYoguNAWCcgn3RhZbuqXdrs1ovRnaGo1DiAqjNZhHtUC2501nmov_wsf2_vZCdxRJ1pzNOpAh8xkT2cxq-D4TQuE6RfWwLY1bB5mRRIPJC3AllIU9zuVZUVVgSID-C1o3leyXMBkqcToIFvOhC0v4bNpimZZYR8P5oEGtqjINK-YAFiwJeM3IZ238HYta0tVtL0zi35zvY5ThSXoqjF0e1ocDSjorb1fuv7GUxwAotEQkKVkOrcwus8rF88XmqFDUZ4e2jY8NbIqZt5mKItUfq9biYdXsb6K8mwXEm6omV8oJpZwmr78eZt7IUy5WMzHXcJ3oXpuVqQFJqJEqefv-Qy02x0rDzLtOHweDHzN_7HEy9-2-Vn7lyIMerfgvAi6dQtUqLMfXE-Gepv8dMtlQl2HEIDxiHQh-RtMLbaX6hcrcG0myL36HmUd1Cy09_241UWUfxHDiP7Tp52J5RLFu0rmiZtr9exwLglb4CAYYr-akv-kKO6hW0MwN24dobCwNqpGZ9f4KNBVNhvaH",
+   "meta": {
+    "marketplace": "ozon",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-23T19:00:00Z",
+    "credits_charged": 3,
+    "credits_remaining": 997
+   }
+  }
+ },
+ "wb_reviews": {
+  "params": {
+   "marketplace": "wb",
+   "product_id": "152540730",
+   "max_rating": "4",
+   "limit": "3"
+  },
+  "body": {
+   "summary": {
+    "rating": 4.7,
+    "review_count": 176266,
+    "review_count_precision": "exact",
+    "by_rating": {
+     "1": 4719,
+     "2": 2319,
+     "3": 5421,
+     "4": 13127,
+     "5": 150459
+    },
+    "product_by_rating": {
+     "1": 3817,
+     "2": 1925,
+     "3": 4541,
+     "4": 11058,
+     "5": 133365
+    },
+    "readable_count": 231,
+    "unknown": {
+     "matching_count": "not_shown",
+     "product_review_count": "not_shown"
+    }
+   },
+   "returned_count": 3,
+   "reviews": [
+    {
+     "id": "r_9b550cf27cca7de25426",
+     "product_id": "152540730",
+     "rating": 4,
+     "label": "белый • 38",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "белый"
+      },
+      {
+       "name": "Размер",
+       "value": "38"
+      }
+     ],
+     "text": null,
+     "pros": null,
+     "cons": null,
+     "tags": [
+      "качество",
+      "внешний вид"
+     ],
+     "date": "2026-12-23",
+     "author": null,
+     "likes": 0,
+     "purchase": "bought",
+     "not_in_rating": null,
+     "image_count": 0,
+     "image_urls": [],
+     "video_count": 0,
+     "video_urls": [],
+     "seller_reply": {
+      "text": "Здравствуйте! Спасибо за отзыв. Если остались вопросы, напишите нам в чат с продавцом.",
+      "date": "2026-12-23"
+     }
+    },
+    {
+     "id": "r_17abc3288abe2147a92a",
+     "product_id": "152540730",
+     "rating": 1,
+     "label": "белый • 39",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "белый"
+      },
+      {
+       "name": "Размер",
+       "value": "39"
+      }
+     ],
+     "text": "Через неделю отклеилась подошва",
+     "pros": null,
+     "cons": null,
+     "tags": [],
+     "date": "2026-12-23",
+     "author": "Андрей",
+     "likes": 0,
+     "purchase": "refused",
+     "not_in_rating": null,
+     "image_count": 0,
+     "image_urls": [],
+     "video_count": 0,
+     "video_urls": [],
+     "seller_reply": {
+      "text": "Андрей, здравствуйте! Спасибо за отзыв. Если остались вопросы, напишите нам в чат с продавцом.",
+      "date": "2026-12-23"
+     }
+    },
+    {
+     "id": "r_71c5e995be014e3e18c1",
+     "product_id": "152540730",
+     "rating": 1,
+     "label": "белый • 42",
+     "options": [
+      {
+       "name": "Цвет",
+       "value": "белый"
+      },
+      {
+       "name": "Размер",
+       "value": "42"
+      }
+     ],
+     "text": "Пришли с пятном на носке",
+     "pros": null,
+     "cons": null,
+     "tags": [],
+     "date": "2026-12-22",
+     "author": "Роман",
+     "likes": 0,
+     "purchase": "bought",
+     "not_in_rating": null,
+     "image_count": 0,
+     "image_urls": [],
+     "video_count": 0,
+     "video_urls": [],
+     "seller_reply": {
+      "text": "Роман, здравствуйте! Спасибо за отзыв. Если остались вопросы, напишите нам в чат с продавцом.",
+      "date": "2026-12-22"
+     }
+    }
+   ],
+   "reviews_complete": false,
+   "incomplete_reason": "not_loaded",
+   "next_cursor": "wb.AAAAAAAAAAAAAAAAtMzzTiPIZ3RBXfRuE0M1gmtr9c7Sac8hJoU1z1PZX8T4hNTqatM6WBdLFM8Q-yBCa3IjxbNX_kRn0Rf5cm9J_bj5dCZE1kv33LhxlcWA6juZORBMgXg3yZd3gUIccrqUnkG2unJYzSTWB1bSZcyUx5qhRdLDB_HTJrNAF5NRYv_ZM3RBwKhdp0AIgRTUW1z7GxT5ZO1EcivaPcDsJgCKj1DIrIGmbGXWMKYsF5BK3xSw2tAtDOGa48LMv_P9VqZoxbiUD0mj1QlF51xNY9zRySec0PM6fbCdUw8zV0FRRP0rwDQM7154j-U61-K7syXPW5Y-WOE_v-R8cH1ZkhlWzAu503SAIYoYBG4VGienw2p01UjtHKMF95P5iZ8HABT68OQrdrjLiEhJg5dqu0qkodkZgA",
+   "meta": {
+    "marketplace": "wb",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-23T19:00:00Z",
+    "credits_charged": 1,
+    "credits_remaining": 999
+   }
+  }
+ },
+ "questions": {
+  "params": {
+   "marketplace": "ozon",
+   "product_id": "643726547",
+   "limit": "3"
+  },
+  "body": {
+   "returned_count": 3,
+   "questions": [
+    {
+     "id": "q_8d7d49173e177409c3eb",
+     "product_id": "715031509",
+     "text": "Подойдёт ли этот кофе для турки?",
+     "date": "2022-12-12",
+     "author": "Мария К.",
+     "answer": {
+      "text": "Здравствуйте! Подойдёт, выберите самый мелкий помол.",
+      "author_type": "seller",
+      "date": "2022-12-13"
+     },
+     "answer_count": 3
+    },
+    {
+     "id": "q_52d4ce2cfc34ea45e9a5",
+     "product_id": "715031509",
+     "text": "Какая дата обжарки сейчас на складе?",
+     "date": "2023-11-02",
+     "author": "Алексей П.",
+     "answer": {
+      "text": "Добрый день! Обжариваем каждую неделю, дата стоит на пачке.",
+      "author_type": "seller",
+      "date": "2023-11-02"
+     },
+     "answer_count": 1
+    },
+    {
+     "id": "q_af032e7d0ef81b4d0f99",
+     "product_id": "231701830",
+     "text": "Пачка закрывается на застёжку?",
+     "date": "2025-12-19",
+     "author": "Ольга С.",
+     "answer": {
+      "text": "Добрый день! Да, застёжка есть.",
+      "author_type": "seller",
+      "date": "2025-12-19"
+     },
+     "answer_count": 1
+    }
+   ],
+   "questions_complete": false,
+   "incomplete_reason": "not_loaded",
+   "next_cursor": "ozon.AAAAAAAAAAAAAAAAtMyTUrWsJnRB2cS5w1P0wvXb2qIDlHE9Fn24VnT6VGI1kRrm1uk3w2fe2RjKmZYNFn7GgHPzTM4G1k1yCeOp4ZYhJ8eKq98TBjoloCQNgbbAHKohUi_xxA4f2uo6xIMm9WoCjDMyelVhdyBxAh5rnd1AYiTrSX1bKW_vKFg967_yVg0bA7X9l5fBrT5hHKcp",
+   "unknown": {
+    "total": "not_loaded"
+   },
+   "meta": {
+    "marketplace": "ozon",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-23T19:00:00Z",
+    "credits_charged": 1,
+    "credits_remaining": 999
+   }
+  }
+ },
+ "wb_questions": {
+  "params": {
+   "marketplace": "wb",
+   "product_id": "152540730",
+   "limit": "3"
+  },
+  "body": {
+   "returned_count": 3,
+   "questions": [
+    {
+     "id": "q_332db602f75157719016",
+     "product_id": "152540730",
+     "text": "Подойдут на широкую стопу?",
+     "date": "2026-11-30",
+     "author": null,
+     "answer": {
+      "text": "Здравствуйте! Колодка стандартная. При широкой стопе советуем взять на размер больше.",
+      "author_type": "seller",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "id": "q_2077a23b3eb18c2b8b25",
+     "product_id": "152540730",
+     "text": "Шнурки в комплекте белые?",
+     "date": "2026-11-29",
+     "author": "Никита",
+     "answer": {
+      "text": "Добрый день! Да, белые, одна пара.",
+      "author_type": "seller",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "id": "q_16a99c2201fdb14492f9",
+     "product_id": "152540730",
+     "text": "Можно ли стирать в машинке?",
+     "date": "2026-11-28",
+     "author": "Юлия",
+     "answer": {
+      "text": "Здравствуйте! Лучше чистить влажной щёткой, машинная стирка портит клей.",
+      "author_type": "seller",
+      "date": "2026-11-28"
+     }
+    }
+   ],
+   "questions_complete": false,
+   "incomplete_reason": "not_loaded",
+   "total": 770,
+   "total_precision": "exact",
+   "next_cursor": "wb.AAAAAAAAAAAAAAAAtMyDU6OsJ2RJncQ5tzoP1qxMwLecZMh1Di-x5YlzGKP9KQaPsY1zYFbTrnpdlfeTSXrdyoBskyft3q60AMs8LX6SWbz3GOyTRhyc0UyFBoZ_YTcyUCDeuCPrEjO-3xEZmcNyF9-i1NralcGCOwxdkiaotbFOuGsDrWXoVZCCdQkpFkuPGA_bGQsJVIJbegBXksPASvdKwSY_bK4MbzNR",
+   "meta": {
+    "marketplace": "wb",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-23T19:00:00Z",
+    "credits_charged": 1,
+    "credits_remaining": 999
+   }
+  }
+ },
+ "seller": {
+  "params": {
+   "marketplace": "ozon",
+   "seller_ids": "50771"
+  },
+  "body": {
+   "sellers": [
+    {
+     "id": "50771",
+     "name": "Tasty Coffee",
+     "rating": 4.9,
+     "url": "https://www.ozon.ru/seller/50771/",
+     "premium": true,
+     "legal_name": "ООО \"ТЭЙСТИ КОФЕ\"",
+     "ogrn": "1101831000633",
+     "legal_address": "426006, Россия, Удмуртская Республика, г. Ижевск, ул. Баранова, д. 26, офис 102",
+     "orders": 4000000,
+     "orders_precision": "approximate",
+     "review_count": 783000,
+     "review_count_precision": "approximate",
+     "years_on_marketplace": 5,
+     "working_hours": "согласно режиму работы Ozon",
+     "verified_brands": [
+      {
+       "id": "102064954",
+       "name": "PIX Coffee"
+      },
+      {
+       "id": "83450539",
+       "name": "Tasty Coffee"
+      }
+     ],
+     "unknown": {
+      "inn": "not_shown",
+      "items_sold": "not_shown"
+     }
+    }
+   ],
+   "errors": [],
+   "not_read": [],
+   "meta": {
+    "marketplace": "ozon",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-23T19:00:00Z",
+    "credits_charged": 1,
+    "credits_remaining": 999
+   }
+  }
+ },
+ "wb_seller": {
+  "params": {
+   "marketplace": "wb",
+   "seller_ids": "1418867"
+  },
+  "body": {
+   "sellers": [
+    {
+     "id": "1418867",
+     "name": "JOYCITY",
+     "rating": 4.8,
+     "url": "https://www.wildberries.ru/seller/1418867",
+     "premium": false,
+     "legal_name": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"ТАЙКОНГ\"",
+     "inn": "0800011139",
+     "ogrn": "1230800005523",
+     "kpp": "771401001",
+     "legal_address": "125315, г. Москва, вн.тер.г. муниципальный округ Аэропорт, пр-д Большой Коптевский, д. 3, стр. 1, помещ. 427",
+     "items_sold": 3314273,
+     "items_sold_precision": "exact",
+     "review_count": 1129285,
+     "review_count_precision": "exact",
+     "redeemed_percent": 39,
+     "on_time_percent": 98.41,
+     "years_on_marketplace": 3,
+     "registered_at": "2023-10-23T10:11:28Z",
+     "unknown": {
+      "orders": "not_shown"
+     }
+    }
+   ],
+   "errors": [],
+   "not_read": [],
+   "meta": {
+    "marketplace": "wb",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-23T19:00:00Z",
+    "credits_charged": 1,
+    "credits_remaining": 999
+   }
+  }
+ },
+ "wb_categories": {
+  "params": {
+   "marketplace": "wb"
+  },
+  "body": {
+   "category": {
+    "path": [],
+    "children": [
+     {
+      "id": "131841",
+      "name": "Ресейл"
+     },
+     {
+      "id": "306",
+      "name": "Женщинам"
+     },
+     {
+      "id": "629",
+      "name": "Обувь"
+     },
+     {
+      "id": "115",
+      "name": "Детям"
+     },
+     {
+      "id": "566",
+      "name": "Мужчинам"
+     },
+     {
+      "id": "258",
+      "name": "Дом"
+     },
+     {
+      "id": "128518",
+      "name": "Новый год"
+     },
+     {
+      "id": "543",
+      "name": "Красота"
+     },
+     {
+      "id": "1",
+      "name": "Аксессуары"
+     },
+     {
+      "id": "4830",
+      "name": "Электроника"
+     },
+     {
+      "id": "481",
+      "name": "Игрушки"
+     },
+     {
+      "id": "62827",
+      "name": "Мебель"
+     },
+     {
+      "id": "62057",
+      "name": "Товары для взрослых"
+     },
+     {
+      "id": "10296",
+      "name": "Продукты"
+     },
+     {
+      "id": "131286",
+      "name": "Цветы"
+     },
+     {
+      "id": "16107",
+      "name": "Бытовая техника"
+     },
+     {
+      "id": "6119",
+      "name": "Зоотовары"
+     },
+     {
+      "id": "784",
+      "name": "Спорт"
+     },
+     {
+      "id": "6994",
+      "name": "Автотовары"
+     },
+     {
+      "id": "130624",
+      "name": "Транспортные средства"
+     },
+     {
+      "id": "519",
+      "name": "Книги"
+     },
+     {
+      "id": "1023",
+      "name": "Ювелирные изделия"
+     },
+     {
+      "id": "17006",
+      "name": "Для ремонта"
+     },
+     {
+      "id": "4863",
+      "name": "Сад и дача"
+     },
+     {
+      "id": "10326",
+      "name": "Здоровье"
+     },
+     {
+      "id": "131925",
+      "name": "Адаптивные товары"
+     },
+     {
+      "id": "131840",
+      "name": "Лекарственные препараты"
+     },
+     {
+      "id": "5486",
+      "name": "Канцтовары"
+     },
+     {
+      "id": "131450",
+      "name": "Сделано в России"
+     },
+     {
+      "id": "131953",
+      "name": "Товары оптом"
+     },
+     {
+      "id": "131111",
+      "name": "Культурный код"
+     },
+     {
+      "id": "154865",
+      "name": "Акции"
+     },
+     {
+      "id": "62813",
+      "name": "Цифровые товары"
+     }
+    ]
+   },
+   "meta": {
+    "marketplace": "wb",
+    "region": "Moscow",
+    "currency": "RUB",
+    "fetched_at": "2026-12-17T19:00:00Z",
+    "credits_charged": 1,
+    "credits_remaining": 999
+   }
+  }
+ }
+}

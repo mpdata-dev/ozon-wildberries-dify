@@ -1,0 +1,61 @@
+identity:
+  author: mpdata
+  name: get_sellers
+  label:
+    en_US: Seller details
+    zh_Hans: 卖家信息
+description:
+  human:
+    en_US: Rating and legal details of the company or sole proprietor
+    zh_Hans: 评分，公司或个体工商户的登记信息
+  llm: >-
+    Sellers by id: rating, orders or items sold, legal name, OGRN, address. The id is in `seller.id` of
+    a product from get_products. `errors` says why an id has no answer. It costs 1 credit a seller.
+parameters:
+  - name: marketplace
+    type: select
+    required: true
+    form: llm
+    label:
+      en_US: Marketplace
+      zh_Hans: 平台
+    human_description:
+      en_US: Ozon or Wildberries
+      zh_Hans: Ozon 或 Wildberries
+    llm_description: Where the id is from. ozon is ozon.ru, wb is wildberries.ru.
+    options:
+      - value: ozon
+        label:
+          en_US: Ozon
+          zh_Hans: Ozon
+      - value: wb
+        label:
+          en_US: Wildberries
+          zh_Hans: Wildberries
+  - name: seller_ids
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: Seller IDs
+      zh_Hans: 卖家 ID
+    human_description:
+      en_US: "Seller IDs, separated by commas: 50771,65691. You get them with a product, in seller.id."
+      zh_Hans: "卖家 ID，多个用逗号分隔：50771,65691。查商品时返回的 seller.id 就是卖家 ID。"
+    llm_description: Seller ids from an answer, digits only, separated by commas.
+output_schema:
+  type: object
+  properties:
+    sellers:
+      type: array
+      items:
+        type: object
+    errors:
+      type: array
+      items:
+        type: object
+    credits_charged:
+      type: integer
+extra:
+  python:
+    source: tools/get_sellers.py

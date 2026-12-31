@@ -1,0 +1,62 @@
+identity:
+  author: mpdata
+  name: get_prices
+  label:
+    en_US: Prices and stock
+    zh_Hans: 价格和库存
+description:
+  human:
+    en_US: "The regular price that any buyer pays, the lower price with a card or wallet, stock, and delivery."
+    zh_Hans: 查普通价（对任何买家都有效）、支付优惠价、库存和配送。
+  llm: >-
+    Price and stock of products by id, to compare or check several at once: `price` for everyone and
+    `special_price` with `special_price_for`, the card or the wallet it needs. In rubles, for Moscow.
+    `errors` says why an id has no answer. It costs 1 credit a product.
+parameters:
+  - name: marketplace
+    type: select
+    required: true
+    form: llm
+    label:
+      en_US: Marketplace
+      zh_Hans: 平台
+    human_description:
+      en_US: "On the other marketplace, the same number belongs to a different product."
+      zh_Hans: 同一个 ID 在两个平台上对应不同的商品。
+    llm_description: Where the id is from. ozon is ozon.ru, wb is wildberries.ru.
+    options:
+      - value: ozon
+        label:
+          en_US: Ozon
+          zh_Hans: Ozon
+      - value: wb
+        label:
+          en_US: Wildberries
+          zh_Hans: Wildberries
+  - name: product_ids
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: Product IDs
+      zh_Hans: 商品 ID
+    human_description:
+      en_US: "Product IDs, separated by commas: 6216642010,1173395288. You can find an ID in the product link."
+      zh_Hans: "商品 ID，多个用逗号分隔：6216642010,1173395288。商品链接里就有 ID。"
+    llm_description: Product ids from an answer or a link, digits only, separated by commas.
+output_schema:
+  type: object
+  properties:
+    products:
+      type: array
+      items:
+        type: object
+    errors:
+      type: array
+      items:
+        type: object
+    credits_charged:
+      type: integer
+extra:
+  python:
+    source: tools/get_prices.py
