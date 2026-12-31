@@ -6,7 +6,7 @@ identity:
     zh_Hans: 商品详情
 description:
   human:
-    en_US: "Full product details by ID: prices, stock, delivery, seller information, characteristics, and variants."
+    en_US: "Get prices, stock, delivery options, seller details, specifications, and variants by product ID or link."
     zh_Hans: 按 ID 查完整商品详情，包括价格、库存、配送、卖家信息、规格参数和各个规格。
   llm: >-
     The whole card of a product by id: price for everyone and with a condition, stock, delivery,
@@ -19,10 +19,10 @@ parameters:
     required: true
     form: llm
     label:
-      en_US: Marketplace
+      en_US: "Marketplace"
       zh_Hans: 平台
     human_description:
-      en_US: "On the other marketplace, the same number belongs to a different product."
+      en_US: "The same ID can refer to different products on Ozon and Wildberries"
       zh_Hans: 同一个 ID 在两个平台上对应不同的商品。
     llm_description: Where the id is from. ozon is ozon.ru, wb is wildberries.ru.
     options:
@@ -39,10 +39,10 @@ parameters:
     required: true
     form: llm
     label:
-      en_US: Product IDs
+      en_US: "Product IDs or links"
       zh_Hans: 商品 ID
     human_description:
-      en_US: "Product IDs, separated by commas: 6216642010,1173395288. You can also enter links to the products."
+      en_US: "Separate product IDs or links with commas, for example 6216642010,1173395288"
       zh_Hans: "商品 ID，多个用逗号分隔：6216642010,1173395288。也可以填商品链接。"
     llm_description: Product ids from an answer, or links to products on the same marketplace, separated by commas.
 output_schema:

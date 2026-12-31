@@ -20,10 +20,10 @@ parameters:
     required: true
     form: llm
     label:
-      en_US: Marketplace
+      en_US: "Marketplace"
       zh_Hans: 平台
     human_description:
-      en_US: "On the other marketplace, the same number belongs to a different product."
+      en_US: "The same ID can refer to different products on Ozon and Wildberries"
       zh_Hans: 同一个 ID 在两个平台上对应不同的商品。
     llm_description: Where the id is from. ozon is ozon.ru, wb is wildberries.ru.
     options:
@@ -40,10 +40,10 @@ parameters:
     required: true
     form: llm
     label:
-      en_US: Product ID
+      en_US: "Product ID or link"
       zh_Hans: 商品 ID
     human_description:
-      en_US: Product ID or a link to the product.
+      en_US: "Enter the product number or paste its URL"
       zh_Hans: 商品 ID 或商品链接。
     llm_description: Product id from an answer, or a link to the product on the same marketplace.
   - name: sort
@@ -51,10 +51,10 @@ parameters:
     required: false
     form: llm
     label:
-      en_US: Order of the reviews
+      en_US: "Sort reviews by"
       zh_Hans: 评价的排序方式
     human_description:
-      en_US: "By default, Ozon puts new and helpful reviews first, and Wildberries puts new ones first. newest works only on Wildberries."
+      en_US: "Ozon shows recent and helpful reviews first by default. Newest first is available only on Wildberries and is its default"
       zh_Hans: 不传时，Ozon 先返回新评价和有用的评价，Wildberries 先返回最新的。newest 只能用于 Wildberries。
     llm_description: One of rating_asc, rating_desc, newest. Only Wildberries has newest; on Ozon leave `sort` out for new reviews.
     options:
@@ -78,10 +78,10 @@ parameters:
     max: 5
     precision: 0
     label:
-      en_US: Only reviews with this rating or lower
+      en_US: "Maximum star rating"
       zh_Hans: 只返回这个星级及以下的评价
     human_description:
-      en_US: "On Ozon, if you set max_rating, use sort=rating_asc or remove sort."
+      en_US: "Include reviews with this many stars or fewer. On Ozon, choose Lowest rating first or leave the sort order unset"
       zh_Hans: 在 Ozon 上用 max_rating 时，要加上 sort=rating_asc，或者去掉 sort。
     llm_description: Only reviews with this many stars or fewer, 1 to 5. On Ozon not with `sort` `rating_desc`.
   - name: with_text
@@ -90,10 +90,10 @@ parameters:
     form: llm
     default: false
     label:
-      en_US: Only reviews that include text
+      en_US: "Reviews with text only"
       zh_Hans: 只返回有文字的评价
     human_description:
-      en_US: "On Ozon, you also pay for the skipped reviews that have no text."
+      en_US: "On Ozon, ratings without text still count toward the cost"
       zh_Hans: 在 Ozon 上，没有文字的评价会跳过，但同样要扣积分。
     llm_description: Only reviews with words, not stars alone.
   - name: variant_only
@@ -102,10 +102,10 @@ parameters:
     form: llm
     default: false
     label:
-      en_US: Only reviews of the variant with this product_id
+      en_US: "Only this variant"
       zh_Hans: 只返回这个 product_id 对应规格的评价
     human_description:
-      en_US: Only reviews of the variant with this product_id, not of other colors or sizes.
+      en_US: "Match the product ID you entered. On Wildberries, one ID covers all sizes of the same color"
       zh_Hans: 只返回这个 product_id 对应规格的评价，不含其他颜色和尺码。
     llm_description: Only reviews of this `product_id`, not of other variants.
   - name: seller_reply
@@ -114,10 +114,10 @@ parameters:
     form: llm
     default: false
     label:
-      en_US: Seller reply
+      en_US: "Include seller replies"
       zh_Hans: 卖家回复
     human_description:
-      en_US: "1 credit for every 20 reviews on Ozon or 50 on Wildberries. On Ozon, 3 credits with seller replies or comments"
+      en_US: "Ozon: 3 credits per 20 reviews with replies, or 1 credit without. Wildberries: 1 credit per 50 reviews, including available replies"
       zh_Hans: Ozon 每 20 条评价 1 积分，Wildberries 每 50 条 1 积分。Ozon 上只要带上卖家回复或评论，就要 3 积分
     llm_description: Adds replies of the seller on Ozon and costs 3 credits for each 20 reviews there. On Wildberries they always come.
   - name: limit
@@ -129,10 +129,10 @@ parameters:
     max: 500
     precision: 0
     label:
-      en_US: How many reviews you need
+      en_US: "Maximum reviews"
       zh_Hans: 需要多少条评价
     human_description:
-      en_US: How many reviews you need. Ozon may return fewer.
+      en_US: "Choose 1 to 500. Ozon usually shows up to 99 reviews per sort order"
       zh_Hans: 需要多少条评价。Ozon 返回的可能更少。
     llm_description: How many reviews are needed.
 output_schema:

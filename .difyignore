@@ -12,3 +12,4 @@ tests/
 pyproject.toml
 requirements-dev.txt
 THIRD_PARTY.md
+uv.lock

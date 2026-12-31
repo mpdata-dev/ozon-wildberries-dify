@@ -6,7 +6,7 @@ identity:
     zh_Hans: 商品问答
 description:
   human:
-    en_US: "Questions about all variants of a product, and the answers to them. Ozon puts helpful ones first, and Wildberries puts new ones first."
+    en_US: "Get buyer questions and answers across all variants. Ozon shows the most helpful questions first. Wildberries shows the newest first."
     zh_Hans: 商品所有规格的问答。Ozon 先返回有用的，Wildberries 先返回最新的。
   llm: >-
     Questions of buyers and the answers. `answer` null: nobody answered. Texts are in Russian; they are
@@ -17,10 +17,10 @@ parameters:
     required: true
     form: llm
     label:
-      en_US: Marketplace
+      en_US: "Marketplace"
       zh_Hans: 平台
     human_description:
-      en_US: "On the other marketplace, the same number belongs to a different product."
+      en_US: "The same ID can refer to different products on Ozon and Wildberries"
       zh_Hans: 同一个 ID 在两个平台上对应不同的商品。
     llm_description: Where the id is from. ozon is ozon.ru, wb is wildberries.ru.
     options:
@@ -37,10 +37,10 @@ parameters:
     required: true
     form: llm
     label:
-      en_US: Product ID
+      en_US: "Product ID or link"
       zh_Hans: 商品 ID
     human_description:
-      en_US: Product ID or a link to the product.
+      en_US: "Enter the product number or paste its URL"
       zh_Hans: 商品 ID 或商品链接。
     llm_description: Product id from an answer, or a link to the product on the same marketplace.
   - name: limit
@@ -52,10 +52,10 @@ parameters:
     max: 500
     precision: 0
     label:
-      en_US: How many questions you need
+      en_US: "Maximum questions"
       zh_Hans: 需要多少个问题
     human_description:
-      en_US: How many questions you need.
+      en_US: "Choose 1 to 500 questions per product"
       zh_Hans: 需要多少个问题。
     llm_description: How many questions are needed.
 output_schema:

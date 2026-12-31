@@ -6,7 +6,7 @@ identity:
     zh_Hans: 商品搜索
 description:
   human:
-    en_US: Search by text, category, brand, or seller. Products come in the same order as on the marketplace.
+    en_US: "Find products by search term, category, brand, or seller in the marketplace's sort order."
     zh_Hans: 按关键词、类目、品牌或卖家搜索商品，返回顺序和平台上一样。
   llm: >-
     Search products of the Russian marketplaces Ozon and Wildberries by words, or list a category,
@@ -40,10 +40,10 @@ parameters:
     required: false
     form: llm
     label:
-      en_US: Search query
+      en_US: "Search term"
       zh_Hans: 关键词
     human_description:
-      en_US: "The text to search for, in Russian."
+      en_US: "Enter a Russian term, such as кружка (mug). Leave blank if you use a category ID"
       zh_Hans: 搜索关键词，用俄语写。
     llm_description: Words, in Russian; translate them first. Not together with `category_id`.
   - name: category_id
@@ -51,10 +51,10 @@ parameters:
     required: false
     form: llm
     label:
-      en_US: Category ID
+      en_US: "Category ID"
       zh_Hans: 类目 ID
     human_description:
-      en_US: Pass either this or query.
+      en_US: "Enter category.id from the product details instead of a search term"
       zh_Hans: 和 query 二选一。
     llm_description: The `category.id` of a product from get_products; not together with `query`.
   - name: brand_ids
@@ -62,10 +62,10 @@ parameters:
     required: false
     form: llm
     label:
-      en_US: Brand IDs
+      en_US: "Brand IDs"
       zh_Hans: 品牌 ID
     human_description:
-      en_US: Take brand.id from any of its products. Separate IDs with commas.
+      en_US: "Find brand.id in the product details. Separate IDs with commas"
       zh_Hans: 查该品牌的任意一个商品，从中取 brand.id。多个 ID 用逗号分隔。
     llm_description: Up to 20, separated by commas. `brand.id` of a product.
   - name: seller_ids
@@ -73,10 +73,10 @@ parameters:
     required: false
     form: llm
     label:
-      en_US: Seller IDs
+      en_US: "Seller IDs"
       zh_Hans: 卖家 ID
     human_description:
-      en_US: "Seller IDs, separated by commas: 50771,65691. You get them with a product, in seller.id."
+      en_US: "Find seller.id in the product details. Separate IDs with commas, for example 50771,65691"
       zh_Hans: "卖家 ID，多个用逗号分隔：50771,65691。查商品时返回的 seller.id 就是卖家 ID。"
     llm_description: Up to 20, separated by commas. `seller.id` of a product.
   - name: price_min
@@ -86,10 +86,10 @@ parameters:
     min: 0
     precision: 0
     label:
-      en_US: Minimum price
+      en_US: "Minimum price (₽)"
       zh_Hans: 最低价格
     human_description:
-      en_US: "Minimum price, in whole rubles. You get only products in that range, but every page read costs 1 credit, even if no product on it fits. One request reads at most 20 pages that have no matching products, and the search stops there."
+      en_US: "Enter whole rubles. Each page costs 1 credit, even if no products match. A request can read up to 20 pages without a match"
       zh_Hans: 最低价格，单位为卢布（₽），填整数。只返回这个价格区间内的商品，但每读一页结果扣 1 积分，整页都没有符合条件的商品也照扣。没有符合条件商品的页，一次请求最多读 20 页，然后停止搜索。
     llm_description: Whole rubles. Compared with `special_price` on Ozon and with `price` on Wildberries. Each page read costs 1 credit, also one without a product inside. No products and `complete` false means that the pages read had none; there may be some further.
   - name: price_max
@@ -99,10 +99,10 @@ parameters:
     min: 0
     precision: 0
     label:
-      en_US: Maximum price
+      en_US: "Maximum price (₽)"
       zh_Hans: 最高价格
     human_description:
-      en_US: "Maximum price, in whole rubles."
+      en_US: "Enter whole rubles. Each page costs 1 credit, even if no products match. A request can read up to 20 pages without a match"
       zh_Hans: 最高价格，单位为卢布，填整数。
     llm_description: Whole rubles.
   - name: sort
@@ -111,10 +111,10 @@ parameters:
     form: llm
     default: popular
     label:
-      en_US: Order of the products
+      en_US: "Sort products by"
       zh_Hans: 商品的排序方式
     human_description:
-      en_US: "When you sort by price, Wildberries uses price and Ozon uses special_price."
+      en_US: "Wildberries sorts by the regular price (price). Ozon sorts by the discounted price (special_price) when available"
       zh_Hans: 按价格排序时，Ozon 按 special_price 排，Wildberries 按 price 排。
     llm_description: Order of the whole list. One of popular, price_asc, price_desc, newest, rating_desc.
     options:
@@ -147,10 +147,10 @@ parameters:
     max: 500
     precision: 0
     label:
-      en_US: How many products you need
+      en_US: "Maximum products"
       zh_Hans: 需要多少个商品
     human_description:
-      en_US: 1 credit per results page, which has about 8 products on Ozon or up to 100 on Wildberries
+      en_US: "Each page costs 1 credit and contains about 8 products on Ozon or up to 100 on Wildberries"
       zh_Hans: 每页 1 积分。Ozon 每页约 8 个商品，Wildberries 每页最多 100 个
     llm_description: How many products are needed.
 output_schema:
