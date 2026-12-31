@@ -123,6 +123,26 @@ def test_a_price_range_gives_only_products_inside(api, invoke):
     }
 
 
+def nothing_in_range():
+    return body("search") | {"products": [], "returned_count": 0}
+
+
+def test_a_price_range_without_products_costs_one_request(api, invoke):
+    api.gives(nothing_in_range(), body("search"))
+    answer = invoke("search_products", marketplace="ozon", query="наушники", price_max=1)
+    assert len(api.asked) == 1
+    assert (answer["products"], answer["complete"], answer["error"]) == ([], False, None)
+    assert answer["incomplete_reason"] == "not_loaded"
+
+
+def test_a_price_range_stops_at_the_first_answer_without_products(api, invoke):
+    more = body("wb_search") | {"next_cursor": "wb.more"}
+    api.gives(body("search"), more, nothing_in_range(), body("search"))
+    answer = invoke("search_products", marketplace="ozon", query="наушники", price_min=1, limit=99)
+    assert len(api.asked) == 3
+    assert (len(answer["products"]), answer["complete"]) == (15, False)
+
+
 def test_a_search_without_a_limit_does_not_spend_the_whole_balance(api, invoke):
     api.gives(body("search") | {"next_cursor": None})
     invoke("search_products", marketplace="ozon", query="наушники")
@@ -151,6 +171,78 @@ def test_a_wrong_key_fails_the_node(api, invoke, tool):
         invoke(tool, key="bad-key", **CALLS[tool])
 
 
+def test_newest_reviews_of_ozon_are_refused_before_they_cost(api, invoke):
+    with pytest.raises(ValueError, match="Ozon has no order `newest`"):
+        invoke("get_reviews", marketplace="ozon", product_id="643726547", sort="newest")
+    assert api.asked == []
+
+
+def test_newest_reviews_of_wildberries_are_given(api, invoke):
+    api.gives(body("wb_reviews"))
+    invoke("get_reviews", marketplace="wb", product_id="152540730", sort="newest", limit=3)
+    assert api.asked[0][1]["sort"] == "newest"
+
+
+WB_LINK = "https://www.wildberries.ru/catalog/152540730/detail.aspx?size=1"
+OZON_LINK = "ozon.ru/product/futbolka-happyfox-6216642010/"
+
+
+@pytest.mark.parametrize(
+    ("tool", "recording"), [("get_reviews", "wb_reviews"), ("get_questions", "wb_questions")]
+)
+def test_a_link_is_taken_for_its_product(api, invoke, tool, recording):
+    api.gives(body(recording))
+    invoke(tool, marketplace="wb", product_id=f" {WB_LINK} ", limit=3)
+    assert "/products/152540730/" in api.asked[0][0]
+
+
+def test_links_and_ids_can_be_mixed(api, invoke):
+    api.gives(body("prices"))
+    invoke("get_prices", marketplace="ozon", product_ids=f"{OZON_LINK},5745760413，1\n")
+    assert api.asked == [("/v1/ozon/prices", {"product_ids": "6216642010,5745760413,1"})]
+
+
+def test_a_link_of_a_product_page_is_taken_for_its_product(api, invoke):
+    api.gives(body("product"))
+    invoke("get_products", marketplace="ozon", product_ids=OZON_LINK)
+    assert api.asked[0][0] == "/v1/ozon/products/6216642010"
+
+
+@pytest.mark.parametrize(
+    ("tool", "name"),
+    [
+        ("get_reviews", "product_id"),
+        ("get_questions", "product_id"),
+        ("get_prices", "product_ids"),
+        ("get_products", "product_ids"),
+    ],
+)
+def test_a_link_to_the_other_marketplace_is_refused(api, invoke, tool, name):
+    with pytest.raises(ValueError, match="link to Wildberries, but the marketplace is Ozon"):
+        invoke(tool, marketplace="ozon", **{name: WB_LINK})
+    assert api.asked == []
+
+
+@pytest.mark.parametrize("product", ["https://ozon.ru/t/abc", "headphones", ""])
+def test_what_is_not_a_product_is_refused_in_plain_words(api, invoke, product):
+    with pytest.raises(ValueError, match="Not a product ID or a link to a product"):
+        invoke("get_reviews", marketplace="ozon", product_id=product)
+    assert api.asked == []
+
+
+def test_a_long_limit_says_how_long_to_wait(api, invoke):
+    api.gives(LIMIT | {"retry_after_seconds": 36})
+    with pytest.raises(UnavailableError, match="reached. Wait 36 seconds and retry.$"):
+        invoke("get_sellers", **CALLS["get_sellers"])
+    assert len(api.asked) == 1
+
+
+def test_a_long_limit_after_some_rows_says_how_long_to_wait(api, invoke):
+    api.gives(body("search"), LIMIT)
+    answer = invoke("search_products", marketplace="ozon", query="наушники", limit=8)
+    assert answer["error"] == "A rate limit is reached. Wait 60 seconds and retry."
+
+
 @pytest.mark.parametrize("tool", ["get_reviews", "get_questions"])
 def test_no_such_product_fails_the_node(api, invoke, tool):
     api.gives(NOT_FOUND)
@@ -177,6 +269,22 @@ def test_a_short_limit_is_waited_out(api, invoke):
 def test_a_good_key_is_saved(api, save_key):
     api.gives(body("wb_categories"))
     save_key({"api_key": "good-key"})
+
+
+DIRTY_KEY = " good\x00-\u200bk ey\r\n"
+
+
+def test_invisible_characters_of_a_key_are_dropped(api, save_key, invoke):
+    api.gives(body("wb_categories"), body("wb_seller"))
+    save_key({"api_key": DIRTY_KEY})
+    invoke("get_sellers", key=DIRTY_KEY, **CALLS["get_sellers"])
+    assert len(api.asked) == 2
+
+
+def test_the_error_of_a_wrong_key_does_not_show_it(api, save_key):
+    with pytest.raises(ToolProviderCredentialValidationError) as refused:
+        save_key({"api_key": "SECRET\x00key"})
+    assert "SECRET" not in str(refused.value)
 
 
 @pytest.mark.parametrize("key", ["bad-key", "", "ключ"])

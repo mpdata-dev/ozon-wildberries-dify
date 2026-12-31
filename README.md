@@ -15,7 +15,7 @@ Prices, stock, and reviews from the Russian marketplaces Ozon and Wildberries fo
 | Q&A (`get_questions`) | What buyers ask and what answers they get | 1 credit per 20 questions | 1 credit per request |
 | Seller details (`get_sellers`) | Rating and legal details of the company or sole proprietor | 1 credit per seller | 1 credit per seller |
 
-A page of search results has about 8 products on Ozon or up to 100 on Wildberries. With a price range, each results page the plugin reads costs 1 credit, even if no products on it match. Nothing found is free 100 times a day, then costs 1 credit.
+A page of search results has about 8 products on Ozon or up to 100 on Wildberries. With a price range, each results page the plugin reads costs 1 credit, even if no products on it match. One request reads at most 20 pages that have no matching products. The search stops after the first request that finds nothing and returns `complete` = `false`. Nothing found is free 100 times a day, then costs 1 credit.
 
 ## Configure
 
@@ -30,6 +30,8 @@ Add the tools to an Agent and ask:
 - Price and stock: How much is https://www.ozon.ru/product/futbolka-happyfox-1173395288/ and how many are left?
 - Reviews: What do buyers complain about in reviews of product 643726547 on Ozon? Look only at reviews with ratings from 1 to 3 and tell me how many reviews you read.
 - Seller: Who sells product 152540730 on Wildberries? Give me the company name, tax ID (INN), and registration number (OGRN).
+
+Where a tool takes a product ID, you can also enter a link to the product.
 
 You set how many products, reviews, or questions a tool returns in its settings.
 
@@ -64,7 +66,7 @@ If a field is listed in `unknown`, its value isn't known.
 
 - Prices, stock, and delivery are for Moscow, prices are in rubles.
 - Product names, characteristics, and reviews come in Russian. Search queries need to be in Russian too.
-- Ozon usually returns up to 99 reviews per sort order, and Wildberries up to about 1,000.
+- Ozon usually returns up to 99 reviews per sort order, and Wildberries up to about 1,000. The order `newest` works only on Wildberries.
 - There's no sales data or price history, and the stock number on Ozon is approximate.
 - Public data only. MPData returns what any buyer sees on the marketplace. It isn't either marketplace's official API.
 
@@ -75,7 +77,7 @@ If a field is listed in `unknown`, its value isn't known.
 | The API key is not valid. | If the key was revoked, [create a new one](https://app.mpdata.dev/keys?new=1&utm_source=dify&utm_medium=readme&utm_content=ozon-wildberries-dify) |
 | The account has not enough credits. | [Top up credits or upgrade your plan](https://mpdata.dev/en/pricing/?utm_source=dify&utm_medium=readme&utm_content=ozon-wildberries-dify) |
 | Ozon has no product with this id. | Check the ID and the marketplace: on the other marketplace, the same number belongs to a different product |
-| A rate limit is reached. | The plugin has already retried for 30 seconds. Leave longer pauses between requests |
+| A rate limit is reached. Wait 36 seconds and retry. | The plugin waits and retries by itself for up to 30 seconds. If the wait is longer, it fails at once and the message says how many seconds to wait |
 
 [All errors](https://mpdata.dev/en/docs/errors/?utm_source=dify&utm_medium=readme&utm_content=ozon-wildberries-dify). An error costs nothing, except `not_found` after the first 100 empty results of the day.
 

@@ -89,9 +89,9 @@ parameters:
       en_US: Minimum price
       zh_Hans: 最低价格
     human_description:
-      en_US: "Minimum price, in whole rubles. You get only products in that range, but every page read costs 1 credit, even if no product on it fits."
-      zh_Hans: 最低价格，单位为卢布（₽），填整数。只返回这个价格区间内的商品，但每读一页结果扣 1 积分，整页都没有符合条件的商品也照扣。
-    llm_description: Whole rubles. Compared with `special_price` on Ozon and with `price` on Wildberries.
+      en_US: "Minimum price, in whole rubles. You get only products in that range, but every page read costs 1 credit, even if no product on it fits. One request reads at most 20 pages that have no matching products, and the search stops there."
+      zh_Hans: 最低价格，单位为卢布（₽），填整数。只返回这个价格区间内的商品，但每读一页结果扣 1 积分，整页都没有符合条件的商品也照扣。没有符合条件商品的页，一次请求最多读 20 页，然后停止搜索。
+    llm_description: Whole rubles. Compared with `special_price` on Ozon and with `price` on Wildberries. Each page read costs 1 credit, also one without a product inside. No products and `complete` false means that the pages read had none; there may be some further.
   - name: price_max
     type: number
     required: false

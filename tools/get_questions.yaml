@@ -40,9 +40,9 @@ parameters:
       en_US: Product ID
       zh_Hans: 商品 ID
     human_description:
-      en_US: Product ID. You can find it in the product link.
-      zh_Hans: 商品 ID，商品链接里就有。
-    llm_description: Digits only. Product id from an answer or a link.
+      en_US: Product ID or a link to the product.
+      zh_Hans: 商品 ID 或商品链接。
+    llm_description: Product id from an answer, or a link to the product on the same marketplace.
   - name: limit
     type: number
     required: false

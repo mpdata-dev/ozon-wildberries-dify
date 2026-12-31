@@ -43,9 +43,9 @@ parameters:
       en_US: Product ID
       zh_Hans: 商品 ID
     human_description:
-      en_US: Product ID. You can find it in the product link.
-      zh_Hans: 商品 ID，商品链接里就有。
-    llm_description: Digits only. Product id from an answer or a link.
+      en_US: Product ID or a link to the product.
+      zh_Hans: 商品 ID 或商品链接。
+    llm_description: Product id from an answer, or a link to the product on the same marketplace.
   - name: sort
     type: select
     required: false
@@ -54,9 +54,9 @@ parameters:
       en_US: Order of the reviews
       zh_Hans: 评价的排序方式
     human_description:
-      en_US: "By default, Ozon puts new and helpful reviews first, and Wildberries puts new ones first."
-      zh_Hans: 不传时，Ozon 先返回新评价和有用的评价，Wildberries 先返回最新的。
-    llm_description: One of rating_asc, rating_desc, newest.
+      en_US: "By default, Ozon puts new and helpful reviews first, and Wildberries puts new ones first. newest works only on Wildberries."
+      zh_Hans: 不传时，Ozon 先返回新评价和有用的评价，Wildberries 先返回最新的。newest 只能用于 Wildberries。
+    llm_description: One of rating_asc, rating_desc, newest. Only Wildberries has newest; on Ozon leave `sort` out for new reviews.
     options:
       - value: rating_asc
         label:

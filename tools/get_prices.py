@@ -4,11 +4,11 @@ from typing import Any
 from dify_plugin import Tool
 from dify_plugin.entities.tool import ToolInvokeMessage
 
-from tools._answers import connect, messages, read_batch
+from tools._answers import connect, messages, product_ids, read_batch
 
 
 class GetPricesTool(Tool):
     def _invoke(self, tool_parameters: dict[str, Any]) -> Generator[ToolInvokeMessage, None, None]:
         with connect(self, tool_parameters) as client:
-            answer = read_batch("products", client.prices(tool_parameters["product_ids"]))
+            answer = read_batch("products", client.prices(product_ids(tool_parameters)))
         yield from messages(self, answer)

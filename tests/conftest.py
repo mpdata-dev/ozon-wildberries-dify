@@ -30,7 +30,7 @@ def api(monkeypatch):
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             address = urlsplit(self.path)
-            query = {name: values[0] for name, values in parse_qs(address.query).items()}
+            query = {name: ",".join(values) for name, values in parse_qs(address.query).items()}
             stand.asked.append((address.path, query))
             wrong_key = self.headers["Authorization"] != f"Bearer {KEY}"
             answer = WRONG_KEY if wrong_key else stand.answers.pop(0)

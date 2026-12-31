@@ -41,9 +41,9 @@ parameters:
       en_US: Product IDs
       zh_Hans: 商品 ID
     human_description:
-      en_US: "Product IDs, separated by commas: 6216642010,1173395288. You can find an ID in the product link."
-      zh_Hans: "商品 ID，多个用逗号分隔：6216642010,1173395288。商品链接里就有 ID。"
-    llm_description: Product ids from an answer or a link, digits only, separated by commas.
+      en_US: "Product IDs, separated by commas: 6216642010,1173395288. You can also enter links to the products."
+      zh_Hans: "商品 ID，多个用逗号分隔：6216642010,1173395288。也可以填商品链接。"
+    llm_description: Product ids from an answer, or links to products on the same marketplace, separated by commas.
 output_schema:
   type: object
   properties:
