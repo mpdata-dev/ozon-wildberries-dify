@@ -11,8 +11,8 @@ description:
   llm: >-
     The whole card of a product by id: price for everyone and with a condition, stock, delivery,
     seller, rating, brand, category, characteristics, description, photos and a short list of the
-    variants. In rubles, for Moscow. It costs 2 credits a product on Ozon and 1 on Wildberries, so for
-    price or stock alone use get_prices. `errors` says why an id has no answer.
+    variants. In rubles, for Moscow. For price or stock alone use get_prices. `errors` says why an id
+    has no answer.
 parameters:
   - name: marketplace
     type: select

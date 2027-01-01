@@ -11,7 +11,7 @@ description:
   llm: >-
     Price and stock of products by id, to compare or check several at once: `price` for everyone and
     `special_price` with `special_price_for`, the card or the wallet it needs. In rubles, for Moscow.
-    `errors` says why an id has no answer. It costs 1 credit a product.
+    `errors` says why an id has no answer.
 parameters:
   - name: marketplace
     type: select

@@ -93,8 +93,8 @@ parameters:
       en_US: "Reviews with text only"
       zh_Hans: 只返回有文字的评价
     human_description:
-      en_US: "On Ozon, ratings without text still count toward the cost"
-      zh_Hans: 在 Ozon 上，没有文字的评价会跳过，但同样要扣积分。
+      en_US: "Skip ratings without text"
+      zh_Hans: 跳过没有文字的评价。
     llm_description: Only reviews with words, not stars alone.
   - name: variant_only
     type: boolean
@@ -117,9 +117,9 @@ parameters:
       en_US: "Include seller replies"
       zh_Hans: 卖家回复
     human_description:
-      en_US: "Ozon: 3 credits per 20 reviews with replies, or 1 credit without. Wildberries: 1 credit per 50 reviews, including available replies"
-      zh_Hans: Ozon 每 20 条评价 1 积分，Wildberries 每 50 条 1 积分。Ozon 上只要带上卖家回复或评论，就要 3 积分
-    llm_description: Adds replies of the seller on Ozon and costs 3 credits for each 20 reviews there. On Wildberries they always come.
+      en_US: "Wildberries reviews always include available replies"
+      zh_Hans: Wildberries 的评价始终包含已有的卖家回复。
+    llm_description: Adds replies of the seller on Ozon. On Wildberries they always come.
   - name: limit
     type: number
     required: false
