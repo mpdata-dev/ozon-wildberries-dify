@@ -15,15 +15,13 @@ Search Ozon and Wildberries, compare prices, check stock, and read buyer reviews
 | Q&A (`get_questions`) | Buyer questions and answers across product variants | 1 credit per 20 questions | 1 credit per request |
 | Seller details (`get_sellers`) | Rating and legal details of the company or sole proprietor | 1 credit per seller | 1 credit per seller |
 
-**Search costs.** Each results page costs 1 credit and contains about 8 products on Ozon or up to 100 on Wildberries. With a price filter, you pay for each page even if no products match. A request can read up to 20 pages without a match. If a request returns no products, the search stops with `complete` set to `false`.
-
-Nothing found is free 100 times a day, then costs 1 credit.
+A page of search results has about 8 products on Ozon or up to 100 on Wildberries. With a price filter, a request can read up to 20 pages without a match. If a request returns no products, the search stops with `complete` set to `false`.
 
 ## Configure
 
 1. Install the plugin in Dify 1.17.1 or later and allow outbound HTTPS connections to `api.mpdata.dev`.
 2. [Get an API key](https://app.mpdata.dev/keys?new=1&utm_source=dify&utm_medium=readme&utm_content=ozon-wildberries-dify). One key works for both marketplaces.
-3. Go to **Tools → Ozon and Wildberries data API | MPData → Authentication**. Paste your API key. Saving it costs 1 credit because the plugin checks the key by requesting the category list.
+3. Go to **Tools → Ozon and Wildberries data API | MPData → Authentication**. Paste your API key.
 
 ## Use in an Agent
 
@@ -79,6 +77,6 @@ If a field is listed in `unknown`, its value isn't known. Don't treat a missing 
 | Ozon has no product with this id. | Check the product ID and marketplace. The same ID can refer to different products on Ozon and Wildberries. |
 | A rate limit is reached. Wait 36 seconds and retry. | The plugin waits and retries by itself for up to 30 seconds. If the wait is longer, it fails at once and the message says how many seconds to wait |
 
-[All errors](https://mpdata.dev/en/docs/errors/?utm_source=dify&utm_medium=readme&utm_content=ozon-wildberries-dify). An error costs nothing, except `not_found` after the first 100 empty results of the day.
+[All errors](https://mpdata.dev/en/docs/errors/?utm_source=dify&utm_medium=readme&utm_content=ozon-wildberries-dify).
 
 [Privacy](PRIVACY.md) · License [MIT](LICENSE) · Ozon and Wildberries are trademarks of their respective owners.

@@ -10,7 +10,7 @@ description:
     zh_Hans: 评分，公司或个体工商户的登记信息
   llm: >-
     Sellers by id: rating, orders or items sold, legal name, OGRN, address. The id is in `seller.id` of
-    a product from get_products. `errors` says why an id has no answer. It costs 1 credit a seller.
+    a product from get_products. `errors` says why an id has no answer.
 parameters:
   - name: marketplace
     type: select
